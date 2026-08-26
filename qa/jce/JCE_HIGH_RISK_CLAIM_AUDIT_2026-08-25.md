@@ -1,7 +1,7 @@
 # JCE high-risk claim audit
 
 Final rescan: 2026-08-26  
-Final main-manuscript SHA-256: `c093983b07dbf318ce3d17ee8b772d5e9eb977a53ae28bd47b20be4cfec7a2a5`  
+Final main-manuscript SHA-256: `c365efd8a38eac2e9fbb787083788c86677c8d88a4a34a56200343e5210afcb5`  
 Final Supplementary Methods SHA-256: `2e0f9c9fe1b94112e7e2a5c7748c77db1098ba90e5a02226a7c6f90d9c72a242`
 
 The deterministic scanner returned one evidence-gap flag for “no study.” The complete sentence specifies the prespecified search cutoff (2026-08-22), screened denominator (2137 DOI/title-deduplicated records), and direct-collision criterion (paired row-level and participant-aware estimates across at least eight public human clinical transcriptomic tasks). The following sentence explicitly calls it a bounded empirical gap and disclaims priority for recognizing repeated-measures leakage or leakage-safe software.

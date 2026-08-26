@@ -4,7 +4,7 @@ Date: 2026-08-26
 
 ## Status
 
-**Scientific and manuscript-format status: PASS.** Authorship, affiliation, competing interests, ethics, CRediT, acknowledgments, originality, preprint status, and concurrent-submission status are complete. The manuscript is not yet upload-ready because corresponding-author email and telephone number, permanent archive links, the Elsevier declarations-tool output, and the editable DOCX remain outstanding.
+**Scientific and manuscript-format status: PASS.** Authorship, affiliation, corresponding-author contact details, competing interests, ethics, CRediT, acknowledgments, originality, preprint status, and concurrent-submission status are complete. The manuscript is not yet upload-ready because permanent archive links, the Elsevier declarations-tool output, and the editable DOCX remain outstanding.
 
 ## Scientific lock
 
@@ -46,14 +46,13 @@ The final pass preserved all populations, task definitions, validation arms, mod
 
 ## Author-owned blockers before upload
 
-1. Corresponding-author email and telephone number.
-2. Competing-interest DOCX generated through the Elsevier declarations tool; the manuscript statement already records no competing interests.
-3. Permanent public code and results archive DOI/URLs.
-4. Confirmation that the AI-use statements accurately describe the author's review and oversight.
-5. Single-column editable DOCX production after the fields above are supplied.
+1. Competing-interest DOCX generated through the Elsevier declarations tool; the manuscript statement already records no competing interests.
+2. Permanent public code and results archive DOI/URLs.
+3. Confirmation that the AI-use statements accurately describe the author's review and oversight.
+4. Single-column editable DOCX production after the fields above are supplied.
 
 ## Public archive preparation
 
-A sanitized public-release candidate has been assembled at `release/IDENTITY_LEAKAGE_BENCHMARK_PUBLIC_RELEASE_2026-08-26.zip`. It contains 199 manifested files; all 199 SHA-256 hashes and byte sizes passed verification. The package excludes the manuscript, title page, cover letter, downloaded expression matrices, serialized task objects, private contacts, local usernames, machine names, and private filesystem paths. Public upload remains blocked only by the author's license choice and final repository/archive metadata.
+A sanitized public-release candidate has been assembled at `release/IDENTITY_LEAKAGE_BENCHMARK_PUBLIC_RELEASE_2026-08-26.zip`. It contains 198 manifested files; all 198 SHA-256 hashes and byte sizes passed verification. The package excludes the manuscript, title page, cover letter, downloaded expression matrices, serialized task objects, compiled Python caches, private contacts, local usernames, machine names, and private filesystem paths. Executable code is licensed under MIT; author-generated documentation and result materials are licensed under CC BY 4.0. Public upload now depends only on establishing the remote repository and permanent archive metadata.
 
 These are genuine submission requirements, not reasons to rerun or redesign the analysis.
