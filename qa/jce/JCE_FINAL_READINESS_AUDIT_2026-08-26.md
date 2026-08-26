@@ -4,7 +4,7 @@ Date: 2026-08-26
 
 ## Status
 
-**Scientific and manuscript-format status: PASS.** Authorship, affiliation, corresponding-author contact details, competing interests, ethics, CRediT, acknowledgments, originality, preprint status, and concurrent-submission status are complete. The manuscript is not yet upload-ready because permanent archive links, the Elsevier declarations-tool output, and the editable DOCX remain outstanding.
+**Scientific and manuscript-format status: PASS.** Authorship, affiliation, corresponding-author contact details, competing interests, ethics, CRediT, acknowledgments, originality, preprint status, concurrent-submission status, and the public GitHub repository are complete. The manuscript is not yet upload-ready because the permanent archive DOI, the Elsevier declarations-tool output, and the editable DOCX remain outstanding.
 
 ## Scientific lock
 
@@ -47,7 +47,7 @@ The final pass preserved all populations, task definitions, validation arms, mod
 ## Author-owned blockers before upload
 
 1. Competing-interest DOCX generated through the Elsevier declarations tool; the manuscript statement already records no competing interests.
-2. Permanent public code and results archive DOI/URLs.
+2. Permanent archive DOI for the versioned public code/results release; the GitHub repository URL is complete.
 3. Confirmation that the AI-use statements accurately describe the author's review and oversight.
 4. Single-column editable DOCX production after the fields above are supplied.
 

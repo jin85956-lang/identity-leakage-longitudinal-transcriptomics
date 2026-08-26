@@ -46,7 +46,7 @@ The main execution sequence is represented by the scripts in `scripts/leakage_be
 
 ## Citation and DOI
 
-Use `CITATION.cff` for author and title metadata. Add the final GitHub URL and archive DOI to the manuscript only after the public repository and permanent archive record exist. `ZENODO_METADATA_TEMPLATE.json` is a draft metadata record for that step.
+The public repository is https://github.com/jin85956-lang/identity-leakage-longitudinal-transcriptomics. Use `CITATION.cff` for author and title metadata. The versioned archive DOI will be added after permanent deposition. `ZENODO_METADATA_TEMPLATE.json` records the metadata prepared for that step.
 
 ## License
 

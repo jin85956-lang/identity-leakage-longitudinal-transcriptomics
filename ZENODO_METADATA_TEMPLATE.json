@@ -21,5 +21,12 @@
   "publication_date": "2026-08-26",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "notes": "Dual-license release: executable source code is licensed under MIT; author-generated documentation, result summaries, tables, figure source data, and figures are licensed under CC BY 4.0. Repository-origin expression matrices are excluded. Add the code-repository URL before deposition."
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jin85956-lang/identity-leakage-longitudinal-transcriptomics",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Dual-license release: executable source code is licensed under MIT; author-generated documentation, result summaries, tables, figure source data, and figures are licensed under CC BY 4.0. Repository-origin expression matrices are excluded."
 }

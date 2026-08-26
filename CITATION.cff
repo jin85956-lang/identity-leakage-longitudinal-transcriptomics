@@ -9,6 +9,7 @@ authors:
 version: 1.0.0
 date-released: 2026-08-26
 license: MIT
+repository-code: "https://github.com/jin85956-lang/identity-leakage-longitudinal-transcriptomics"
 keywords:
   - data leakage
   - longitudinal transcriptomics
