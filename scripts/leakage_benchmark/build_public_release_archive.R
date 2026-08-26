@@ -23,6 +23,11 @@ main <- function() {
   append_directory <- function(source_dir, relative_dir, pattern = NULL) {
     files <- list.files(source_dir, recursive = TRUE, full.names = TRUE, pattern = pattern)
     files <- files[!file.info(files)$isdir]
+    normalized_files <- gsub("\\\\", "/", files)
+    files <- files[
+      !grepl("/(?:__pycache__|\\.pytest_cache|\\.mypy_cache)/", normalized_files, perl = TRUE) &
+      !grepl("\\.(?:pyc|pyo)$", normalized_files, ignore.case = TRUE, perl = TRUE)
+    ]
     data.table(
       source = files,
       relative = file.path(relative_dir, substring(files, nchar(source_dir) + 2L))
