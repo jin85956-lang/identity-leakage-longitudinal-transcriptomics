@@ -1,0 +1,2 @@
+tasks	repetitions_per_task_minimum	median_apparent_optimism	q25_apparent_optimism	q75_apparent_optimism	minimum_apparent_optimism	maximum_apparent_optimism	positive_task_repetitions	nonpositive_task_repetitions
+10	20	0.10450563204005	0.0531468968968969	0.34963768115942	-0.16796875	0.617647058823529	172	28

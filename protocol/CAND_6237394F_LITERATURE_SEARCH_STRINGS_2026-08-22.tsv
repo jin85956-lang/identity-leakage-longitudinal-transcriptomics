@@ -1,0 +1,5 @@
+search_id	concept	query
+LIT-TBTX-Q1	TB treatment outcome blood transcriptomics	(tuberculosis OR TB) AND (treatment response OR treatment outcome OR culture conversion OR relapse) AND (whole blood OR blood) AND (transcriptom* OR RNA signature OR gene expression)
+LIT-TBTX-Q2	external transportability	(tuberculosis OR TB) AND (treatment response OR treatment outcome OR culture conversion OR relapse) AND (transcriptom* OR RNA signature OR gene expression) AND (external validation OR validation OR multicohort OR cross-cohort OR transportability)
+LIT-TBTX-Q3	exact repositories	GSE89403 OR GSE295312 OR PRJNA1254172
+LIT-TBTX-Q4	exact new-study title	"Gene expression-based, treatment response analyses using Nanostring nCounter"

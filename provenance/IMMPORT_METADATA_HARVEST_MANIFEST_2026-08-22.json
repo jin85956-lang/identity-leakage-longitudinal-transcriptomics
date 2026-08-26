@@ -1,0 +1,21 @@
+{
+  "stage": "ImmPort all-study search metadata harvest",
+  "metadata_only": true,
+  "source_url": "https://www.immport.org/data/query/api/search/study/download",
+  "started_utc": "2026-08-22T13:04:15.941009+00:00",
+  "finished_utc": "2026-08-22T13:04:18.895412+00:00",
+  "source_rows": 1502,
+  "unique_accessions": 1502,
+  "human_species_rows": 635,
+  "clinical_trial_yes_rows": 189,
+  "outputs": {
+    "data/raw_metadata/immport_all_study_search_2026-08-22.tsv": {
+      "bytes": 1958107,
+      "sha256": "8ce58e20380923328c69c40dc7242cfd6845420731ef221a71b1964a7bad9fb7"
+    },
+    "results/repository_study_registry_immport_2026-08-22.tsv.gz": {
+      "bytes": 498746,
+      "sha256": "9edafd85c054c8b0d1a5a16a4763e68faf4860abd0c84c59a5bc821bf52568ff"
+    }
+  }
+}

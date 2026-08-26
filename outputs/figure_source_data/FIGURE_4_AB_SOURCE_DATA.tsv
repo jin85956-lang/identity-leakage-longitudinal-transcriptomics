@@ -1,0 +1,41 @@
+task_id	task	arm	auroc	task_axis	analysis
+LB-TASK-01	Crohn disease	Row-wise	0.858996496496497	Crohn disease	true_outcome
+LB-TASK-02	Ulcerative colitis	Row-wise	0.855131414267835	Ulcerative colitis	true_outcome
+LB-TASK-03	Asthma	Row-wise	1	Asthma	true_outcome
+LB-TASK-04	Lupus nephritis	Row-wise	0.5125	Lupus nephritis	true_outcome
+LB-TASK-05	Typhoid challenge	Row-wise	0.878105590062112	Typhoid challenge	true_outcome
+LB-TASK-06	Melanoma	Row-wise	0.807692307692308	Melanoma	true_outcome
+LB-TASK-07	Multiple sclerosis	Row-wise	0.63	Multiple sclerosis	true_outcome
+LB-TASK-08	Prostate cancer	Row-wise	0.565102974828375	Prostate cancer	true_outcome
+LB-TASK-09	Tuberculosis	Row-wise	0.939153439153439	Tuberculosis	true_outcome
+LB-TASK-10	Ovarian cancer	Row-wise	0.4619140625	Ovarian cancer	true_outcome
+LB-TASK-01	Crohn disease	Participant-grouped	0.486032907907908	Crohn disease	true_outcome
+LB-TASK-02	Ulcerative colitis	Participant-grouped	0.735607008760951	Ulcerative colitis	true_outcome
+LB-TASK-03	Asthma	Participant-grouped	0.639705882352941	Asthma	true_outcome
+LB-TASK-04	Lupus nephritis	Participant-grouped	0.535714285714286	Lupus nephritis	true_outcome
+LB-TASK-05	Typhoid challenge	Participant-grouped	0.482919254658385	Typhoid challenge	true_outcome
+LB-TASK-06	Melanoma	Participant-grouped	0.489102564102564	Melanoma	true_outcome
+LB-TASK-07	Multiple sclerosis	Participant-grouped	0.671111111111111	Multiple sclerosis	true_outcome
+LB-TASK-08	Prostate cancer	Participant-grouped	0.554118993135012	Prostate cancer	true_outcome
+LB-TASK-09	Tuberculosis	Participant-grouped	0.488536155202822	Tuberculosis	true_outcome
+LB-TASK-10	Ovarian cancer	Participant-grouped	0.4638671875	Ovarian cancer	true_outcome
+LB-TASK-01	Crohn disease	Row-wise	0.845792667667668	Crohn disease	participant_label_permutation
+LB-TASK-02	Ulcerative colitis	Row-wise	0.729349186483104	Ulcerative colitis	participant_label_permutation
+LB-TASK-03	Asthma	Row-wise	1	Asthma	participant_label_permutation
+LB-TASK-04	Lupus nephritis	Row-wise	0.475	Lupus nephritis	participant_label_permutation
+LB-TASK-05	Typhoid challenge	Row-wise	0.869565217391305	Typhoid challenge	participant_label_permutation
+LB-TASK-06	Melanoma	Row-wise	0.822435897435897	Melanoma	participant_label_permutation
+LB-TASK-07	Multiple sclerosis	Row-wise	0.502222222222222	Multiple sclerosis	participant_label_permutation
+LB-TASK-08	Prostate cancer	Row-wise	0.502116704805492	Prostate cancer	participant_label_permutation
+LB-TASK-09	Tuberculosis	Row-wise	0.916666666666667	Tuberculosis	participant_label_permutation
+LB-TASK-10	Ovarian cancer	Row-wise	0.5390625	Ovarian cancer	participant_label_permutation
+LB-TASK-01	Crohn disease	Participant-grouped	0.495023148148148	Crohn disease	participant_label_permutation
+LB-TASK-02	Ulcerative colitis	Participant-grouped	0.501877346683354	Ulcerative colitis	participant_label_permutation
+LB-TASK-03	Asthma	Participant-grouped	0.459224598930481	Asthma	participant_label_permutation
+LB-TASK-04	Lupus nephritis	Participant-grouped	0.507142857142857	Lupus nephritis	participant_label_permutation
+LB-TASK-05	Typhoid challenge	Participant-grouped	0.485248447204969	Typhoid challenge	participant_label_permutation
+LB-TASK-06	Melanoma	Participant-grouped	0.505769230769231	Melanoma	participant_label_permutation
+LB-TASK-07	Multiple sclerosis	Participant-grouped	0.5	Multiple sclerosis	participant_label_permutation
+LB-TASK-08	Prostate cancer	Participant-grouped	0.492276887871854	Prostate cancer	participant_label_permutation
+LB-TASK-09	Tuberculosis	Participant-grouped	0.511904761904762	Tuberculosis	participant_label_permutation
+LB-TASK-10	Ovarian cancer	Participant-grouped	0.51953125	Ovarian cancer	participant_label_permutation

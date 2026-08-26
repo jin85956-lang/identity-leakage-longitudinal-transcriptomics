@@ -1,0 +1,25 @@
+task_id	task	outcome_type	metric	component	optimism
+LB-TASK-01	Crohn disease	binary	AUROC	Global preprocessing	0.00287787787787785
+LB-TASK-02	Ulcerative colitis	binary	AUROC	Global preprocessing	0.00250312891113891
+LB-TASK-03	Asthma	binary	AUROC	Global preprocessing	0
+LB-TASK-04	Lupus nephritis	binary	AUROC	Global preprocessing	0
+LB-TASK-05	Typhoid challenge	binary	AUROC	Global preprocessing	-0.00621118012422356
+LB-TASK-06	Melanoma	binary	AUROC	Global preprocessing	0
+LB-TASK-07	Multiple sclerosis	binary	AUROC	Global preprocessing	0.00222222222222224
+LB-TASK-08	Prostate cancer	binary	AUROC	Global preprocessing	0.000572082379862671
+LB-TASK-09	Tuberculosis	binary	AUROC	Global preprocessing	-0.00044091710758376
+LB-TASK-10	Ovarian cancer	binary	AUROC	Global preprocessing	-0.00390625
+LB-TASK-11	Atopic dermatitis	continuous	R2	Global preprocessing	-0.00379290860641796
+LB-TASK-12	Influenza response	continuous	R2	Global preprocessing	0.00230326232947464
+LB-TASK-01	Crohn disease	binary	AUROC	Split-generating unit	0.0612925425425425
+LB-TASK-02	Ulcerative colitis	binary	AUROC	Split-generating unit	0.0882352941176471
+LB-TASK-03	Asthma	binary	AUROC	Split-generating unit	0.520053475935829
+LB-TASK-04	Lupus nephritis	binary	AUROC	Split-generating unit	0.0339285714285714
+LB-TASK-05	Typhoid challenge	binary	AUROC	Split-generating unit	0.442546583850932
+LB-TASK-06	Melanoma	binary	AUROC	Split-generating unit	0.0923076923076923
+LB-TASK-07	Multiple sclerosis	binary	AUROC	Split-generating unit	0.148888888888889
+LB-TASK-08	Prostate cancer	binary	AUROC	Split-generating unit	0.0217391304347827
+LB-TASK-09	Tuberculosis	binary	AUROC	Split-generating unit	0.35978835978836
+LB-TASK-10	Ovarian cancer	binary	AUROC	Split-generating unit	0.0390625
+LB-TASK-11	Atopic dermatitis	continuous	R2	Split-generating unit	0.573764521404575
+LB-TASK-12	Influenza response	continuous	R2	Split-generating unit	0.854506319559193

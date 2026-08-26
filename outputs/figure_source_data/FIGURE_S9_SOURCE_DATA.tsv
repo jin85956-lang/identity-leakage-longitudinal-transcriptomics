@@ -1,0 +1,37 @@
+task_id	task	outcome_type	metric	arm	performance
+LB-TASK-01	Crohn disease	binary	AUROC	Row-global	0.605142642642643
+LB-TASK-02	Ulcerative colitis	binary	AUROC	Row-global	0.894242803504381
+LB-TASK-03	Asthma	binary	AUROC	Row-global	1
+LB-TASK-04	Lupus nephritis	binary	AUROC	Row-global	0.442857142857143
+LB-TASK-05	Typhoid challenge	binary	AUROC	Row-global	0.903726708074534
+LB-TASK-06	Melanoma	binary	AUROC	Row-global	0.770512820512821
+LB-TASK-07	Multiple sclerosis	binary	AUROC	Row-global	0.782222222222222
+LB-TASK-08	Prostate cancer	binary	AUROC	Row-global	0.620480549199085
+LB-TASK-09	Tuberculosis	binary	AUROC	Row-global	0.931657848324515
+LB-TASK-10	Ovarian cancer	binary	AUROC	Row-global	0.505859375
+LB-TASK-11	Atopic dermatitis	continuous	R2	Row-global	0.451327370368851
+LB-TASK-12	Influenza response	continuous	R2	Row-global	0.909671415212978
+LB-TASK-01	Crohn disease	binary	AUROC	Participant-nested	0.543355855855856
+LB-TASK-02	Ulcerative colitis	binary	AUROC	Participant-nested	0.815394242803505
+LB-TASK-03	Asthma	binary	AUROC	Participant-nested	0.479946524064171
+LB-TASK-04	Lupus nephritis	binary	AUROC	Participant-nested	0.401785714285714
+LB-TASK-05	Typhoid challenge	binary	AUROC	Participant-nested	0.470496894409938
+LB-TASK-06	Melanoma	binary	AUROC	Participant-nested	0.671794871794872
+LB-TASK-07	Multiple sclerosis	binary	AUROC	Participant-nested	0.577777777777778
+LB-TASK-08	Prostate cancer	binary	AUROC	Participant-nested	0.598054919908467
+LB-TASK-09	Tuberculosis	binary	AUROC	Participant-nested	0.569664902998236
+LB-TASK-10	Ovarian cancer	binary	AUROC	Participant-nested	0.486328125
+LB-TASK-11	Atopic dermatitis	continuous	R2	Participant-nested	-0.082733405996673
+LB-TASK-12	Influenza response	continuous	R2	Participant-nested	0.0511899770019026
+LB-TASK-01	Crohn disease	binary	AUROC	Deployment landmark	0.551213713713714
+LB-TASK-02	Ulcerative colitis	binary	AUROC	Deployment landmark	0.661451814768461
+LB-TASK-03	Asthma	binary	AUROC	Deployment landmark	0.451871657754011
+LB-TASK-04	Lupus nephritis	binary	AUROC	Deployment landmark	0.494642857142857
+LB-TASK-05	Typhoid challenge	binary	AUROC	Deployment landmark	0.458074534161491
+LB-TASK-06	Melanoma	binary	AUROC	Deployment landmark	0.455128205128205
+LB-TASK-07	Multiple sclerosis	binary	AUROC	Deployment landmark	0.382222222222222
+LB-TASK-08	Prostate cancer	binary	AUROC	Deployment landmark	0.599656750572082
+LB-TASK-09	Tuberculosis	binary	AUROC	Deployment landmark	0.613756613756614
+LB-TASK-10	Ovarian cancer	binary	AUROC	Deployment landmark	0.484375
+LB-TASK-11	Atopic dermatitis	continuous	R2	Deployment landmark	-0.107895259050138
+LB-TASK-12	Influenza response	continuous	R2	Deployment landmark	-0.00550818199043068

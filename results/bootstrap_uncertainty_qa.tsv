@@ -1,0 +1,11 @@
+check	observed	expected	status
+all_12_locked_tasks_present	TRUE	TRUE	PASS
+ten_binary_and_two_continuous_tasks	10 | 2	10 | 2	PASS
+all_tasks_have_20_repetitions	0	0	PASS
+all_task_point_estimates_inside_bootstrap_intervals	0	0	PASS
+all_positive_probabilities_are_valid	0	0	PASS
+meta_bootstrap_has_ten_binary_tasks	10	10	PASS
+meta_point_estimate_inside_interval	TRUE	TRUE	PASS
+both_locked_random_effects_estimators_present	TRUE	TRUE	PASS
+bootstrap_count_is_2000	2000	2000	PASS
+bootstrap_seed_matches_lock	20260823	20260823	PASS

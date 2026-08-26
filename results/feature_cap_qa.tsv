@@ -1,0 +1,7 @@
+check	observed	expected	status
+all_12_tasks_complete	12	12	PASS
+all_five_locked_caps_present	0	0	PASS
+each_task_cap_has_five_repetitions	0	0	PASS
+participant_nested_has_zero_participant_overlap	0	0	PASS
+fold_maps_identical_to_5000_feature_reference	0	0	PASS
+no_runtime_warnings	0	0	PASS

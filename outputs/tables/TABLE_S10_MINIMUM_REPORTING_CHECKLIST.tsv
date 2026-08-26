@@ -1,0 +1,21 @@
+domain	minimum_item	required_report	why_it_matters
+Analysis unit	Target population unit	State whether the model is intended to generalize to new participants, specimens, visits, sites, or studies	Defines the validation estimand
+Analysis unit	Biological independence	Identify the biological unit that can be considered independent for splitting	Prevents repository rows from being mistaken for independent patients
+Lineage	Participant linkage	Provide or document the derivation of a participant identifier for every analyzed row	Allows grouped splitting and overlap audits
+Lineage	Biological sample linkage	Identify technical rows derived from the same biological sample	Prevents technical replicates from crossing folds
+Lineage	Repeated-specimen structure	Report the number and range of tissues, lesions, compartments, or visits per participant	Shows the available route for identity leakage
+Time	Prediction origin	Define the clinical time at which predictions are intended to be made	Separates retrospective classification from prospective prediction
+Time	Feature availability	State which specimens and covariates exist at the prediction origin	Prevents post-origin information from entering predictors
+Study	Study independence	Document recruitment sites, cohorts, shared participants, and assay dependencies	Determines whether an apparent external cohort is independent
+Splitting	Split-generating unit	State exactly which identifier generated folds or holdouts	Defines whether all rows from one participant remain together
+Splitting	Fold maps	Release fold assignments or deterministic code and seeds	Permits direct verification of the evaluation design
+Splitting	Overlap QA	Report the number of participants and biological samples shared between training and testing	Provides a falsifiable zero-overlap check
+Preprocessing	Missingness and imputation	State whether each preprocessing operation was fitted globally or only in training data	Global estimation can leak information across folds
+Preprocessing	Normalization and scaling	State the estimation set for normalization, centering, and scaling	Clarifies which quantities saw validation data
+Feature construction	Filtering and feature selection	State whether variance filtering, supervised selection, signatures, modules, and embeddings were recomputed inside training folds	Prevents validation information from shaping the feature space
+Model development	Hyperparameter tuning	Separate inner tuning data from outer performance data	Nested evaluation is needed for unbiased tuning
+Performance	Aggregation unit	State whether row predictions were aggregated before calculating participant-level metrics	Aligns reported performance with the clinical target unit
+Performance	Uncertainty unit	Bootstrap or otherwise resample the independent biological unit	Avoids artificially narrow uncertainty from repeated rows
+Transportability	Deployment and study holdout	When relevant, report landmark-only and independent-study performance separately	Participant grouping alone does not establish deployment-time or cross-study transportability
+Transparency	Deviations	Classify analyses as prespecified, added before their own results, or post-result sensitivity analyses	Prevents retrospective analyses from being presented as confirmatory
+Transparency	Retained counterexamples	Report all locked null, small, and reversed tasks or specifications	Limits result-dependent task selection

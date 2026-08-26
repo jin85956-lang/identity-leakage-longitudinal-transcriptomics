@@ -1,0 +1,4 @@
+check	observed	expected	status
+all_12_tasks_complete	12	12	PASS
+each_task_has_complete_permutation_map	0	0	PASS
+guarded_folds_have_zero_participant_overlap	0	0	PASS

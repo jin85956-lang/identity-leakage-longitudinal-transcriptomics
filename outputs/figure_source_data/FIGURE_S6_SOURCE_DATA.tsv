@@ -1,0 +1,25 @@
+task_id	task	outcome_type	analysis	optimism	same_participant_fraction	metric	task_axis
+LB-TASK-01	Crohn disease	binary	True outcome	0.368540415415415	0.596345514950166	AUROC	Crohn disease
+LB-TASK-02	Ulcerative colitis	binary	True outcome	0.112327909887359	0.290566037735849	AUROC	Ulcerative colitis
+LB-TASK-03	Asthma	binary	True outcome	0.360294117647059	0.887385321100917	AUROC	Asthma
+LB-TASK-04	Lupus nephritis	binary	True outcome	-0.00714285714285712	0.00378787878787879	AUROC	Lupus nephritis
+LB-TASK-05	Typhoid challenge	binary	True outcome	0.398291925465839	0.75045871559633	AUROC	Typhoid challenge
+LB-TASK-06	Melanoma	binary	True outcome	0.319230769230769	0.632417582417582	AUROC	Melanoma
+LB-TASK-07	Multiple sclerosis	binary	True outcome	-0.0377777777777778	0	AUROC	Multiple sclerosis
+LB-TASK-08	Prostate cancer	binary	True outcome	0.00606407322654456	0.0105670103092784	AUROC	Prostate cancer
+LB-TASK-09	Tuberculosis	binary	True outcome	0.444664902998236	0.796875	AUROC	Tuberculosis
+LB-TASK-10	Ovarian cancer	binary	True outcome	0	0.075	AUROC	Ovarian cancer
+LB-TASK-11	Atopic dermatitis	continuous	True outcome	0.921506774138008	0.406410256410256	R2	Atopic dermatitis
+LB-TASK-12	Influenza response	continuous	True outcome	0.423769683069972	0.338918918918919	R2	Influenza response
+LB-TASK-01	Crohn disease	binary	Arbitrary participant labels	0.348611111111111	0.592458471760797	AUROC	Crohn disease
+LB-TASK-02	Ulcerative colitis	binary	Arbitrary participant labels	0.224342928660826	0.292767295597484	AUROC	Ulcerative colitis
+LB-TASK-03	Asthma	binary	Arbitrary participant labels	0.540775401069519	0.893669724770642	AUROC	Asthma
+LB-TASK-04	Lupus nephritis	binary	Arbitrary participant labels	-0.0169642857142858	0.00227272727272727	AUROC	Lupus nephritis
+LB-TASK-05	Typhoid challenge	binary	Arbitrary participant labels	0.36723602484472	0.762477064220184	AUROC	Typhoid challenge
+LB-TASK-06	Melanoma	binary	Arbitrary participant labels	0.307692307692308	0.62010989010989	AUROC	Melanoma
+LB-TASK-07	Multiple sclerosis	binary	Arbitrary participant labels	0	0	AUROC	Multiple sclerosis
+LB-TASK-08	Prostate cancer	binary	Arbitrary participant labels	0.00680778032036614	0.0134020618556701	AUROC	Prostate cancer
+LB-TASK-09	Tuberculosis	binary	Arbitrary participant labels	0.404320987654321	0.799625	AUROC	Tuberculosis
+LB-TASK-10	Ovarian cancer	binary	Arbitrary participant labels	0.0390625	0.06953125	AUROC	Ovarian cancer
+LB-TASK-11	Atopic dermatitis	continuous	Arbitrary participant labels	0.63972774339307	0.412820512820513	R2	Atopic dermatitis
+LB-TASK-12	Influenza response	continuous	Arbitrary participant labels	0.557240237293889	0.340202702702703	R2	Influenza response

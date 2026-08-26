@@ -1,0 +1,69 @@
+{
+  "stage": "GEO metadata harvest",
+  "metadata_only": true,
+  "started_utc": "2026-08-22T12:40:11.404210+00:00",
+  "finished_utc": "2026-08-22T12:41:56.816637+00:00",
+  "query_manifest": "PROJECT_ROOT/protocol/GEO_QUERY_FAMILIES_2026-08-22.tsv",
+  "query_manifest_sha256": "2c4d976d4042baee61aa44f966ca666b0dd097c87c1263c3ba84f66736265931",
+  "query_counts": {
+    "treatment_response": 731,
+    "longitudinal_pre_post": 2402,
+    "relapse_remission_progression": 7134,
+    "vaccine_challenge": 1063,
+    "toxicity_adverse_event": 490,
+    "intervention_baseline_followup": 3682
+  },
+  "unique_ids_before_cap": 12913,
+  "max_studies_cap": null,
+  "resumed_existing_summaries": 9400,
+  "studies_written": 12913,
+  "sample_titles_written": 833217,
+  "missing_uids": [],
+  "batch_size": 200,
+  "outputs": {
+    "results/repository_study_registry_geo_2026-08-22.tsv.gz": {
+      "bytes": 6285771,
+      "sha256": "5aae97674c91af2409ffd798d58b386320e2aee051538c2df0d7e45991aa9ae5"
+    },
+    "results/repository_sample_title_registry_geo_2026-08-22.tsv.gz": {
+      "bytes": 7631497,
+      "sha256": "bf4da9c83bb0b037c7e16d50072ffe9fc981c2931a2f72dbfef1428858630858"
+    },
+    "data/raw_metadata/geo_esummary_batches_2026-08-22.jsonl.gz": {
+      "bytes": 12914179,
+      "sha256": "33d37d7be31e04fd16a5042cbb68c208d60c4fd66f8de0c1e7c3f8b6995222c0"
+    }
+  },
+  "search_files": [
+    {
+      "path": "data/raw_metadata/geo_esearch_treatment_response_2026-08-22.json",
+      "bytes": 15437,
+      "sha256": "ec702f990b1d35b16725565ceeedbb7857927b6ad391fda35d5cc1f62daf8c30"
+    },
+    {
+      "path": "data/raw_metadata/geo_esearch_longitudinal_pre_post_2026-08-22.json",
+      "bytes": 47389,
+      "sha256": "526e618faa687989e857865bb524907fe76ffbf53a049f414346c5f193227f87"
+    },
+    {
+      "path": "data/raw_metadata/geo_esearch_relapse_remission_progression_2026-08-22.json",
+      "bytes": 138608,
+      "sha256": "c0d3bacdbdf1874ad9ffd443612bf3c0e78e0f7f7d2ec72673530d132dc044e3"
+    },
+    {
+      "path": "data/raw_metadata/geo_esearch_vaccine_challenge_2026-08-22.json",
+      "bytes": 23219,
+      "sha256": "2dc8a3d2e1856392b8f267b6a13b7c44fd20604c077d9f9df58484444befd223"
+    },
+    {
+      "path": "data/raw_metadata/geo_esearch_toxicity_adverse_event_2026-08-22.json",
+      "bytes": 11824,
+      "sha256": "4f579e1f7777a6e301c3db4ac1ca88f9d5d97cdb7081ce5eb6a15660f57d17ff"
+    },
+    {
+      "path": "data/raw_metadata/geo_esearch_intervention_baseline_followup_2026-08-22.json",
+      "bytes": 72623,
+      "sha256": "55bda636964f3a1e3867b3369be2c744faa8f31a1f2a518d14e0a4c46c8070cb"
+    }
+  ]
+}

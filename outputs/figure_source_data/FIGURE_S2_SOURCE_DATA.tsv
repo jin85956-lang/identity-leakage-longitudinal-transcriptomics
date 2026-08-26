@@ -1,0 +1,721 @@
+task_id	task	outcome_type	metric	repetition	arm	performance
+LB-TASK-01	Crohn disease	binary	AUROC	1	Row-global	0.592154654654655
+LB-TASK-01	Crohn disease	binary	AUROC	1	Participant	0.543355855855856
+LB-TASK-01	Crohn disease	binary	AUROC	1	Landmark	0.535660660660661
+LB-TASK-01	Crohn disease	binary	AUROC	2	Row-global	0.595432932932933
+LB-TASK-01	Crohn disease	binary	AUROC	2	Participant	0.50213963963964
+LB-TASK-01	Crohn disease	binary	AUROC	2	Landmark	0.533858858858859
+LB-TASK-01	Crohn disease	binary	AUROC	3	Row-global	0.592454954954955
+LB-TASK-01	Crohn disease	binary	AUROC	3	Participant	0.539226726726727
+LB-TASK-01	Crohn disease	binary	AUROC	3	Landmark	0.553966466466467
+LB-TASK-01	Crohn disease	binary	AUROC	4	Row-global	0.614964964964965
+LB-TASK-01	Crohn disease	binary	AUROC	4	Participant	0.555518018018018
+LB-TASK-01	Crohn disease	binary	AUROC	4	Landmark	0.555830830830831
+LB-TASK-01	Crohn disease	binary	AUROC	5	Row-global	0.627227227227227
+LB-TASK-01	Crohn disease	binary	AUROC	5	Participant	0.550237737737738
+LB-TASK-01	Crohn disease	binary	AUROC	5	Landmark	0.558170670670671
+LB-TASK-01	Crohn disease	binary	AUROC	6	Row-global	0.623285785785786
+LB-TASK-01	Crohn disease	binary	AUROC	6	Participant	0.555843343343343
+LB-TASK-01	Crohn disease	binary	AUROC	6	Landmark	0.532082082082082
+LB-TASK-01	Crohn disease	binary	AUROC	7	Row-global	0.611236236236236
+LB-TASK-01	Crohn disease	binary	AUROC	7	Participant	0.558333333333333
+LB-TASK-01	Crohn disease	binary	AUROC	7	Landmark	0.563576076076076
+LB-TASK-01	Crohn disease	binary	AUROC	8	Row-global	0.610222722722723
+LB-TASK-01	Crohn disease	binary	AUROC	8	Participant	0.560998498498499
+LB-TASK-01	Crohn disease	binary	AUROC	8	Landmark	0.548836336336336
+LB-TASK-01	Crohn disease	binary	AUROC	9	Row-global	0.609409409409409
+LB-TASK-01	Crohn disease	binary	AUROC	9	Participant	0.543355855855856
+LB-TASK-01	Crohn disease	binary	AUROC	9	Landmark	0.557982982982983
+LB-TASK-01	Crohn disease	binary	AUROC	10	Row-global	0.61524024024024
+LB-TASK-01	Crohn disease	binary	AUROC	10	Participant	0.541228728728729
+LB-TASK-01	Crohn disease	binary	AUROC	10	Landmark	0.553591091091091
+LB-TASK-01	Crohn disease	binary	AUROC	11	Row-global	0.590302802802803
+LB-TASK-01	Crohn disease	binary	AUROC	11	Participant	0.552352352352352
+LB-TASK-01	Crohn disease	binary	AUROC	11	Landmark	0.546071071071071
+LB-TASK-01	Crohn disease	binary	AUROC	12	Row-global	0.597972972972973
+LB-TASK-01	Crohn disease	binary	AUROC	12	Participant	0.544406906906907
+LB-TASK-01	Crohn disease	binary	AUROC	12	Landmark	0.538826326326326
+LB-TASK-01	Crohn disease	binary	AUROC	13	Row-global	0.598536036036036
+LB-TASK-01	Crohn disease	binary	AUROC	13	Participant	0.558070570570571
+LB-TASK-01	Crohn disease	binary	AUROC	13	Landmark	0.560723223223223
+LB-TASK-01	Crohn disease	binary	AUROC	14	Row-global	0.600875875875876
+LB-TASK-01	Crohn disease	binary	AUROC	14	Participant	0.533646146146146
+LB-TASK-01	Crohn disease	binary	AUROC	14	Landmark	0.544894894894895
+LB-TASK-01	Crohn disease	binary	AUROC	15	Row-global	0.622484984984985
+LB-TASK-01	Crohn disease	binary	AUROC	15	Participant	0.550813313313313
+LB-TASK-01	Crohn disease	binary	AUROC	15	Landmark	0.565252752752753
+LB-TASK-01	Crohn disease	binary	AUROC	16	Row-global	0.599712212212212
+LB-TASK-01	Crohn disease	binary	AUROC	16	Participant	0.531806806806807
+LB-TASK-01	Crohn disease	binary	AUROC	16	Landmark	0.561599099099099
+LB-TASK-01	Crohn disease	binary	AUROC	17	Row-global	0.597434934934935
+LB-TASK-01	Crohn disease	binary	AUROC	17	Participant	0.537112112112112
+LB-TASK-01	Crohn disease	binary	AUROC	17	Landmark	0.537424924924925
+LB-TASK-01	Crohn disease	binary	AUROC	18	Row-global	0.612575075075075
+LB-TASK-01	Crohn disease	binary	AUROC	18	Participant	0.525588088088088
+LB-TASK-01	Crohn disease	binary	AUROC	18	Landmark	0.533671171171171
+LB-TASK-01	Crohn disease	binary	AUROC	19	Row-global	0.595132632632633
+LB-TASK-01	Crohn disease	binary	AUROC	19	Participant	0.531631631631632
+LB-TASK-01	Crohn disease	binary	AUROC	19	Landmark	0.556856856856857
+LB-TASK-01	Crohn disease	binary	AUROC	20	Row-global	0.618318318318318
+LB-TASK-01	Crohn disease	binary	AUROC	20	Participant	0.530492992992993
+LB-TASK-01	Crohn disease	binary	AUROC	20	Landmark	0.534196696696697
+LB-TASK-02	Ulcerative colitis	binary	AUROC	1	Row-global	0.873591989987484
+LB-TASK-02	Ulcerative colitis	binary	AUROC	2	Row-global	0.892365456821026
+LB-TASK-02	Ulcerative colitis	binary	AUROC	3	Row-global	0.896120150187735
+LB-TASK-02	Ulcerative colitis	binary	AUROC	4	Row-global	0.90738423028786
+LB-TASK-02	Ulcerative colitis	binary	AUROC	5	Row-global	0.886107634543179
+LB-TASK-02	Ulcerative colitis	binary	AUROC	6	Row-global	0.924906132665832
+LB-TASK-02	Ulcerative colitis	binary	AUROC	7	Row-global	0.918648310387985
+LB-TASK-02	Ulcerative colitis	binary	AUROC	8	Row-global	0.88360450563204
+LB-TASK-02	Ulcerative colitis	binary	AUROC	9	Row-global	0.888610763454318
+LB-TASK-02	Ulcerative colitis	binary	AUROC	10	Row-global	0.914893617021277
+LB-TASK-02	Ulcerative colitis	binary	AUROC	11	Row-global	0.92991239048811
+LB-TASK-02	Ulcerative colitis	binary	AUROC	12	Row-global	0.899874843554443
+LB-TASK-02	Ulcerative colitis	binary	AUROC	13	Row-global	0.888610763454318
+LB-TASK-02	Ulcerative colitis	binary	AUROC	14	Row-global	0.90613266583229
+LB-TASK-02	Ulcerative colitis	binary	AUROC	15	Row-global	0.866082603254067
+LB-TASK-02	Ulcerative colitis	binary	AUROC	16	Row-global	0.878598247809762
+LB-TASK-02	Ulcerative colitis	binary	AUROC	17	Row-global	0.853566958698373
+LB-TASK-02	Ulcerative colitis	binary	AUROC	18	Row-global	0.913642052565707
+LB-TASK-02	Ulcerative colitis	binary	AUROC	19	Row-global	0.908635794743429
+LB-TASK-02	Ulcerative colitis	binary	AUROC	20	Row-global	0.877346683354193
+LB-TASK-02	Ulcerative colitis	binary	AUROC	1	Participant	0.826032540675845
+LB-TASK-02	Ulcerative colitis	binary	AUROC	2	Participant	0.823529411764706
+LB-TASK-02	Ulcerative colitis	binary	AUROC	3	Participant	0.829787234042553
+LB-TASK-02	Ulcerative colitis	binary	AUROC	4	Participant	0.817271589486859
+LB-TASK-02	Ulcerative colitis	binary	AUROC	5	Participant	0.732165206508135
+LB-TASK-02	Ulcerative colitis	binary	AUROC	6	Participant	0.819774718397998
+LB-TASK-02	Ulcerative colitis	binary	AUROC	7	Participant	0.81351689612015
+LB-TASK-02	Ulcerative colitis	binary	AUROC	8	Participant	0.803504380475595
+LB-TASK-02	Ulcerative colitis	binary	AUROC	9	Participant	0.801001251564456
+LB-TASK-02	Ulcerative colitis	binary	AUROC	10	Participant	0.802252816020025
+LB-TASK-02	Ulcerative colitis	binary	AUROC	11	Participant	0.806007509386733
+LB-TASK-02	Ulcerative colitis	binary	AUROC	12	Participant	0.822277847309137
+LB-TASK-02	Ulcerative colitis	binary	AUROC	13	Participant	0.851063829787234
+LB-TASK-02	Ulcerative colitis	binary	AUROC	14	Participant	0.812265331664581
+LB-TASK-02	Ulcerative colitis	binary	AUROC	15	Participant	0.817271589486859
+LB-TASK-02	Ulcerative colitis	binary	AUROC	16	Participant	0.7909887359199
+LB-TASK-02	Ulcerative colitis	binary	AUROC	17	Participant	0.863579474342929
+LB-TASK-02	Ulcerative colitis	binary	AUROC	18	Participant	0.809762202753442
+LB-TASK-02	Ulcerative colitis	binary	AUROC	19	Participant	0.798498122653317
+LB-TASK-02	Ulcerative colitis	binary	AUROC	20	Participant	0.829787234042553
+LB-TASK-02	Ulcerative colitis	binary	AUROC	1	Landmark	0.703379224030038
+LB-TASK-02	Ulcerative colitis	binary	AUROC	2	Landmark	0.65206508135169
+LB-TASK-02	Ulcerative colitis	binary	AUROC	3	Landmark	0.653316645807259
+LB-TASK-02	Ulcerative colitis	binary	AUROC	4	Landmark	0.694618272841051
+LB-TASK-02	Ulcerative colitis	binary	AUROC	5	Landmark	0.610763454317897
+LB-TASK-02	Ulcerative colitis	binary	AUROC	6	Landmark	0.660826032540676
+LB-TASK-02	Ulcerative colitis	binary	AUROC	7	Landmark	0.645807259073842
+LB-TASK-02	Ulcerative colitis	binary	AUROC	8	Landmark	0.637046307884856
+LB-TASK-02	Ulcerative colitis	binary	AUROC	9	Landmark	0.668335419274093
+LB-TASK-02	Ulcerative colitis	binary	AUROC	10	Landmark	0.658322903629537
+LB-TASK-02	Ulcerative colitis	binary	AUROC	11	Landmark	0.662077596996245
+LB-TASK-02	Ulcerative colitis	binary	AUROC	12	Landmark	0.680851063829787
+LB-TASK-02	Ulcerative colitis	binary	AUROC	13	Landmark	0.644555694618273
+LB-TASK-02	Ulcerative colitis	binary	AUROC	14	Landmark	0.705882352941176
+LB-TASK-02	Ulcerative colitis	binary	AUROC	15	Landmark	0.639549436795995
+LB-TASK-02	Ulcerative colitis	binary	AUROC	16	Landmark	0.662077596996245
+LB-TASK-02	Ulcerative colitis	binary	AUROC	17	Landmark	0.69712140175219
+LB-TASK-02	Ulcerative colitis	binary	AUROC	18	Landmark	0.662077596996245
+LB-TASK-02	Ulcerative colitis	binary	AUROC	19	Landmark	0.65081351689612
+LB-TASK-02	Ulcerative colitis	binary	AUROC	20	Landmark	0.683354192740926
+LB-TASK-03	Asthma	binary	AUROC	1	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	2	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	3	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	4	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	5	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	6	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	7	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	8	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	9	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	10	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	11	Row-global	0.997326203208556
+LB-TASK-03	Asthma	binary	AUROC	12	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	13	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	14	Row-global	0.997326203208556
+LB-TASK-03	Asthma	binary	AUROC	15	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	16	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	17	Row-global	0.997326203208556
+LB-TASK-03	Asthma	binary	AUROC	18	Row-global	0.997326203208556
+LB-TASK-03	Asthma	binary	AUROC	19	Row-global	0.909090909090909
+LB-TASK-03	Asthma	binary	AUROC	20	Row-global	1
+LB-TASK-03	Asthma	binary	AUROC	1	Participant	0.585561497326203
+LB-TASK-03	Asthma	binary	AUROC	2	Participant	0.457219251336898
+LB-TASK-03	Asthma	binary	AUROC	3	Participant	0.475935828877005
+LB-TASK-03	Asthma	binary	AUROC	4	Participant	0.467914438502674
+LB-TASK-03	Asthma	binary	AUROC	5	Participant	0.473262032085562
+LB-TASK-03	Asthma	binary	AUROC	6	Participant	0.435828877005348
+LB-TASK-03	Asthma	binary	AUROC	7	Participant	0.483957219251337
+LB-TASK-03	Asthma	binary	AUROC	8	Participant	0.433155080213904
+LB-TASK-03	Asthma	binary	AUROC	9	Participant	0.582887700534759
+LB-TASK-03	Asthma	binary	AUROC	10	Participant	0.508021390374332
+LB-TASK-03	Asthma	binary	AUROC	11	Participant	0.427807486631016
+LB-TASK-03	Asthma	binary	AUROC	12	Participant	0.556149732620321
+LB-TASK-03	Asthma	binary	AUROC	13	Participant	0.382352941176471
+LB-TASK-03	Asthma	binary	AUROC	14	Participant	0.409090909090909
+LB-TASK-03	Asthma	binary	AUROC	15	Participant	0.513368983957219
+LB-TASK-03	Asthma	binary	AUROC	16	Participant	0.537433155080214
+LB-TASK-03	Asthma	binary	AUROC	17	Participant	0.513368983957219
+LB-TASK-03	Asthma	binary	AUROC	18	Participant	0.449197860962567
+LB-TASK-03	Asthma	binary	AUROC	19	Participant	0.494652406417112
+LB-TASK-03	Asthma	binary	AUROC	20	Participant	0.574866310160428
+LB-TASK-03	Asthma	binary	AUROC	1	Landmark	0.56951871657754
+LB-TASK-03	Asthma	binary	AUROC	2	Landmark	0.526737967914439
+LB-TASK-03	Asthma	binary	AUROC	3	Landmark	0.446524064171123
+LB-TASK-03	Asthma	binary	AUROC	4	Landmark	0.505347593582888
+LB-TASK-03	Asthma	binary	AUROC	5	Landmark	0.406417112299465
+LB-TASK-03	Asthma	binary	AUROC	6	Landmark	0.435828877005348
+LB-TASK-03	Asthma	binary	AUROC	7	Landmark	0.401069518716577
+LB-TASK-03	Asthma	binary	AUROC	8	Landmark	0.377005347593583
+LB-TASK-03	Asthma	binary	AUROC	9	Landmark	0.467914438502674
+LB-TASK-03	Asthma	binary	AUROC	10	Landmark	0.409090909090909
+LB-TASK-03	Asthma	binary	AUROC	11	Landmark	0.323529411764706
+LB-TASK-03	Asthma	binary	AUROC	12	Landmark	0.529411764705882
+LB-TASK-03	Asthma	binary	AUROC	13	Landmark	0.435828877005348
+LB-TASK-03	Asthma	binary	AUROC	14	Landmark	0.417112299465241
+LB-TASK-03	Asthma	binary	AUROC	15	Landmark	0.446524064171123
+LB-TASK-03	Asthma	binary	AUROC	16	Landmark	0.486631016042781
+LB-TASK-03	Asthma	binary	AUROC	17	Landmark	0.467914438502674
+LB-TASK-03	Asthma	binary	AUROC	18	Landmark	0.457219251336898
+LB-TASK-03	Asthma	binary	AUROC	19	Landmark	0.489304812834225
+LB-TASK-03	Asthma	binary	AUROC	20	Landmark	0.478609625668449
+LB-TASK-04	Lupus nephritis	binary	AUROC	1	Row-global	0.432142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	2	Row-global	0.432142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	3	Row-global	0.396428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	4	Row-global	0.557142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	5	Row-global	0.532142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	6	Row-global	0.439285714285714
+LB-TASK-04	Lupus nephritis	binary	AUROC	7	Row-global	0.517857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	8	Row-global	0.285714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	9	Row-global	0.442857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	10	Row-global	0.453571428571429
+LB-TASK-04	Lupus nephritis	binary	AUROC	11	Row-global	0.367857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	12	Row-global	0.492857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	13	Row-global	0.442857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	14	Row-global	0.507142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	15	Row-global	0.460714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	16	Row-global	0.360714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	17	Row-global	0.371428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	18	Row-global	0.446428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	19	Row-global	0.321428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	20	Row-global	0.460714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	1	Participant	0.496428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	2	Participant	0.535714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	3	Participant	0.314285714285714
+LB-TASK-04	Lupus nephritis	binary	AUROC	4	Participant	0.378571428571429
+LB-TASK-04	Lupus nephritis	binary	AUROC	5	Participant	0.582142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	6	Participant	0.257142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	7	Participant	0.375
+LB-TASK-04	Lupus nephritis	binary	AUROC	8	Participant	0.392857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	9	Participant	0.464285714285714
+LB-TASK-04	Lupus nephritis	binary	AUROC	10	Participant	0.428571428571429
+LB-TASK-04	Lupus nephritis	binary	AUROC	11	Participant	0.492857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	12	Participant	0.235714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	13	Participant	0.471428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	14	Participant	0.353571428571429
+LB-TASK-04	Lupus nephritis	binary	AUROC	15	Participant	0.332142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	16	Participant	0.485714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	17	Participant	0.317857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	18	Participant	0.482142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	19	Participant	0.410714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	20	Participant	0.360714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	1	Landmark	0.510714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	2	Landmark	0.492857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	3	Landmark	0.471428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	4	Landmark	0.607142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	5	Landmark	0.632142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	6	Landmark	0.435714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	7	Landmark	0.539285714285714
+LB-TASK-04	Lupus nephritis	binary	AUROC	8	Landmark	0.446428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	9	Landmark	0.496428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	10	Landmark	0.510714285714286
+LB-TASK-04	Lupus nephritis	binary	AUROC	11	Landmark	0.553571428571429
+LB-TASK-04	Lupus nephritis	binary	AUROC	12	Landmark	0.257142857142857
+LB-TASK-04	Lupus nephritis	binary	AUROC	13	Landmark	0.567857142857143
+LB-TASK-04	Lupus nephritis	binary	AUROC	14	Landmark	0.439285714285714
+LB-TASK-04	Lupus nephritis	binary	AUROC	15	Landmark	0.328571428571429
+LB-TASK-04	Lupus nephritis	binary	AUROC	16	Landmark	0.539285714285714
+LB-TASK-04	Lupus nephritis	binary	AUROC	17	Landmark	0.446428571428571
+LB-TASK-04	Lupus nephritis	binary	AUROC	18	Landmark	0.564285714285714
+LB-TASK-04	Lupus nephritis	binary	AUROC	19	Landmark	0.489285714285714
+LB-TASK-04	Lupus nephritis	binary	AUROC	20	Landmark	0.382142857142857
+LB-TASK-05	Typhoid challenge	binary	AUROC	1	Row-global	0.91304347826087
+LB-TASK-05	Typhoid challenge	binary	AUROC	2	Row-global	0.87888198757764
+LB-TASK-05	Typhoid challenge	binary	AUROC	3	Row-global	0.891304347826087
+LB-TASK-05	Typhoid challenge	binary	AUROC	4	Row-global	0.903726708074534
+LB-TASK-05	Typhoid challenge	binary	AUROC	5	Row-global	0.885093167701863
+LB-TASK-05	Typhoid challenge	binary	AUROC	6	Row-global	0.909937888198758
+LB-TASK-05	Typhoid challenge	binary	AUROC	7	Row-global	0.866459627329193
+LB-TASK-05	Typhoid challenge	binary	AUROC	8	Row-global	0.900621118012422
+LB-TASK-05	Typhoid challenge	binary	AUROC	9	Row-global	0.87888198757764
+LB-TASK-05	Typhoid challenge	binary	AUROC	10	Row-global	0.91304347826087
+LB-TASK-05	Typhoid challenge	binary	AUROC	11	Row-global	0.903726708074534
+LB-TASK-05	Typhoid challenge	binary	AUROC	12	Row-global	0.872670807453416
+LB-TASK-05	Typhoid challenge	binary	AUROC	13	Row-global	0.903726708074534
+LB-TASK-05	Typhoid challenge	binary	AUROC	14	Row-global	0.885093167701863
+LB-TASK-05	Typhoid challenge	binary	AUROC	15	Row-global	0.885093167701863
+LB-TASK-05	Typhoid challenge	binary	AUROC	16	Row-global	0.937888198757764
+LB-TASK-05	Typhoid challenge	binary	AUROC	17	Row-global	0.928571428571429
+LB-TASK-05	Typhoid challenge	binary	AUROC	18	Row-global	0.909937888198758
+LB-TASK-05	Typhoid challenge	binary	AUROC	19	Row-global	0.909937888198758
+LB-TASK-05	Typhoid challenge	binary	AUROC	20	Row-global	0.928571428571429
+LB-TASK-05	Typhoid challenge	binary	AUROC	1	Participant	0.496894409937888
+LB-TASK-05	Typhoid challenge	binary	AUROC	2	Participant	0.385093167701863
+LB-TASK-05	Typhoid challenge	binary	AUROC	3	Participant	0.37888198757764
+LB-TASK-05	Typhoid challenge	binary	AUROC	4	Participant	0.46583850931677
+LB-TASK-05	Typhoid challenge	binary	AUROC	5	Participant	0.428571428571429
+LB-TASK-05	Typhoid challenge	binary	AUROC	6	Participant	0.381987577639752
+LB-TASK-05	Typhoid challenge	binary	AUROC	7	Participant	0.335403726708075
+LB-TASK-05	Typhoid challenge	binary	AUROC	8	Participant	0.46583850931677
+LB-TASK-05	Typhoid challenge	binary	AUROC	9	Participant	0.543478260869565
+LB-TASK-05	Typhoid challenge	binary	AUROC	10	Participant	0.490683229813665
+LB-TASK-05	Typhoid challenge	binary	AUROC	11	Participant	0.403726708074534
+LB-TASK-05	Typhoid challenge	binary	AUROC	12	Participant	0.515527950310559
+LB-TASK-05	Typhoid challenge	binary	AUROC	13	Participant	0.5
+LB-TASK-05	Typhoid challenge	binary	AUROC	14	Participant	0.53416149068323
+LB-TASK-05	Typhoid challenge	binary	AUROC	15	Participant	0.5
+LB-TASK-05	Typhoid challenge	binary	AUROC	16	Participant	0.475155279503106
+LB-TASK-05	Typhoid challenge	binary	AUROC	17	Participant	0.540372670807454
+LB-TASK-05	Typhoid challenge	binary	AUROC	18	Participant	0.475155279503106
+LB-TASK-05	Typhoid challenge	binary	AUROC	19	Participant	0.425465838509317
+LB-TASK-05	Typhoid challenge	binary	AUROC	20	Participant	0.425465838509317
+LB-TASK-05	Typhoid challenge	binary	AUROC	1	Landmark	0.583850931677019
+LB-TASK-05	Typhoid challenge	binary	AUROC	2	Landmark	0.322981366459627
+LB-TASK-05	Typhoid challenge	binary	AUROC	3	Landmark	0.475155279503106
+LB-TASK-05	Typhoid challenge	binary	AUROC	4	Landmark	0.400621118012422
+LB-TASK-05	Typhoid challenge	binary	AUROC	5	Landmark	0.385093167701863
+LB-TASK-05	Typhoid challenge	binary	AUROC	6	Landmark	0.416149068322981
+LB-TASK-05	Typhoid challenge	binary	AUROC	7	Landmark	0.397515527950311
+LB-TASK-05	Typhoid challenge	binary	AUROC	8	Landmark	0.512422360248447
+LB-TASK-05	Typhoid challenge	binary	AUROC	9	Landmark	0.506211180124224
+LB-TASK-05	Typhoid challenge	binary	AUROC	10	Landmark	0.543478260869565
+LB-TASK-05	Typhoid challenge	binary	AUROC	11	Landmark	0.332298136645963
+LB-TASK-05	Typhoid challenge	binary	AUROC	12	Landmark	0.527950310559006
+LB-TASK-05	Typhoid challenge	binary	AUROC	13	Landmark	0.456521739130435
+LB-TASK-05	Typhoid challenge	binary	AUROC	14	Landmark	0.62111801242236
+LB-TASK-05	Typhoid challenge	binary	AUROC	15	Landmark	0.552795031055901
+LB-TASK-05	Typhoid challenge	binary	AUROC	16	Landmark	0.481366459627329
+LB-TASK-05	Typhoid challenge	binary	AUROC	17	Landmark	0.459627329192547
+LB-TASK-05	Typhoid challenge	binary	AUROC	18	Landmark	0.400621118012422
+LB-TASK-05	Typhoid challenge	binary	AUROC	19	Landmark	0.425465838509317
+LB-TASK-05	Typhoid challenge	binary	AUROC	20	Landmark	0.388198757763975
+LB-TASK-06	Melanoma	binary	AUROC	1	Row-global	0.746153846153846
+LB-TASK-06	Melanoma	binary	AUROC	2	Row-global	0.846153846153846
+LB-TASK-06	Melanoma	binary	AUROC	3	Row-global	0.774358974358974
+LB-TASK-06	Melanoma	binary	AUROC	4	Row-global	0.769230769230769
+LB-TASK-06	Melanoma	binary	AUROC	5	Row-global	0.746153846153846
+LB-TASK-06	Melanoma	binary	AUROC	6	Row-global	0.756410256410257
+LB-TASK-06	Melanoma	binary	AUROC	7	Row-global	0.769230769230769
+LB-TASK-06	Melanoma	binary	AUROC	8	Row-global	0.725641025641026
+LB-TASK-06	Melanoma	binary	AUROC	9	Row-global	0.728205128205128
+LB-TASK-06	Melanoma	binary	AUROC	10	Row-global	0.82051282051282
+LB-TASK-06	Melanoma	binary	AUROC	11	Row-global	0.787179487179487
+LB-TASK-06	Melanoma	binary	AUROC	12	Row-global	0.687179487179487
+LB-TASK-06	Melanoma	binary	AUROC	13	Row-global	0.764102564102564
+LB-TASK-06	Melanoma	binary	AUROC	14	Row-global	0.77948717948718
+LB-TASK-06	Melanoma	binary	AUROC	15	Row-global	0.77948717948718
+LB-TASK-06	Melanoma	binary	AUROC	16	Row-global	0.776923076923077
+LB-TASK-06	Melanoma	binary	AUROC	17	Row-global	0.784615384615385
+LB-TASK-06	Melanoma	binary	AUROC	18	Row-global	0.78974358974359
+LB-TASK-06	Melanoma	binary	AUROC	19	Row-global	0.751282051282051
+LB-TASK-06	Melanoma	binary	AUROC	20	Row-global	0.771794871794872
+LB-TASK-06	Melanoma	binary	AUROC	1	Participant	0.674358974358975
+LB-TASK-06	Melanoma	binary	AUROC	2	Participant	0.61025641025641
+LB-TASK-06	Melanoma	binary	AUROC	3	Participant	0.712820512820513
+LB-TASK-06	Melanoma	binary	AUROC	4	Participant	0.658974358974359
+LB-TASK-06	Melanoma	binary	AUROC	5	Participant	0.674358974358975
+LB-TASK-06	Melanoma	binary	AUROC	6	Participant	0.669230769230769
+LB-TASK-06	Melanoma	binary	AUROC	7	Participant	0.674358974358975
+LB-TASK-06	Melanoma	binary	AUROC	8	Participant	0.7
+LB-TASK-06	Melanoma	binary	AUROC	9	Participant	0.674358974358975
+LB-TASK-06	Melanoma	binary	AUROC	10	Participant	0.723076923076923
+LB-TASK-06	Melanoma	binary	AUROC	11	Participant	0.707692307692308
+LB-TASK-06	Melanoma	binary	AUROC	12	Participant	0.658974358974359
+LB-TASK-06	Melanoma	binary	AUROC	13	Participant	0.633333333333333
+LB-TASK-06	Melanoma	binary	AUROC	14	Participant	0.682051282051282
+LB-TASK-06	Melanoma	binary	AUROC	15	Participant	0.638461538461539
+LB-TASK-06	Melanoma	binary	AUROC	16	Participant	0.492307692307692
+LB-TASK-06	Melanoma	binary	AUROC	17	Participant	0.661538461538462
+LB-TASK-06	Melanoma	binary	AUROC	18	Participant	0.648717948717949
+LB-TASK-06	Melanoma	binary	AUROC	19	Participant	0.658974358974359
+LB-TASK-06	Melanoma	binary	AUROC	20	Participant	0.71025641025641
+LB-TASK-06	Melanoma	binary	AUROC	1	Landmark	0.443589743589744
+LB-TASK-06	Melanoma	binary	AUROC	2	Landmark	0.37948717948718
+LB-TASK-06	Melanoma	binary	AUROC	3	Landmark	0.466666666666667
+LB-TASK-06	Melanoma	binary	AUROC	4	Landmark	0.535897435897436
+LB-TASK-06	Melanoma	binary	AUROC	5	Landmark	0.397435897435897
+LB-TASK-06	Melanoma	binary	AUROC	6	Landmark	0.348717948717949
+LB-TASK-06	Melanoma	binary	AUROC	7	Landmark	0.441025641025641
+LB-TASK-06	Melanoma	binary	AUROC	8	Landmark	0.484615384615385
+LB-TASK-06	Melanoma	binary	AUROC	9	Landmark	0.466666666666667
+LB-TASK-06	Melanoma	binary	AUROC	10	Landmark	0.415384615384615
+LB-TASK-06	Melanoma	binary	AUROC	11	Landmark	0.412820512820513
+LB-TASK-06	Melanoma	binary	AUROC	12	Landmark	0.317948717948718
+LB-TASK-06	Melanoma	binary	AUROC	13	Landmark	0.471794871794872
+LB-TASK-06	Melanoma	binary	AUROC	14	Landmark	0.494871794871795
+LB-TASK-06	Melanoma	binary	AUROC	15	Landmark	0.517948717948718
+LB-TASK-06	Melanoma	binary	AUROC	16	Landmark	0.4
+LB-TASK-06	Melanoma	binary	AUROC	17	Landmark	0.402564102564103
+LB-TASK-06	Melanoma	binary	AUROC	18	Landmark	0.487179487179487
+LB-TASK-06	Melanoma	binary	AUROC	19	Landmark	0.556410256410256
+LB-TASK-06	Melanoma	binary	AUROC	20	Landmark	0.497435897435897
+LB-TASK-07	Multiple sclerosis	binary	AUROC	1	Row-global	0.737777777777778
+LB-TASK-07	Multiple sclerosis	binary	AUROC	2	Row-global	0.795555555555556
+LB-TASK-07	Multiple sclerosis	binary	AUROC	3	Row-global	0.768888888888889
+LB-TASK-07	Multiple sclerosis	binary	AUROC	4	Row-global	0.751111111111111
+LB-TASK-07	Multiple sclerosis	binary	AUROC	5	Row-global	0.737777777777778
+LB-TASK-07	Multiple sclerosis	binary	AUROC	6	Row-global	0.795555555555556
+LB-TASK-07	Multiple sclerosis	binary	AUROC	7	Row-global	0.782222222222222
+LB-TASK-07	Multiple sclerosis	binary	AUROC	8	Row-global	0.697777777777778
+LB-TASK-07	Multiple sclerosis	binary	AUROC	9	Row-global	0.795555555555556
+LB-TASK-07	Multiple sclerosis	binary	AUROC	10	Row-global	0.786666666666667
+LB-TASK-07	Multiple sclerosis	binary	AUROC	11	Row-global	0.693333333333333
+LB-TASK-07	Multiple sclerosis	binary	AUROC	12	Row-global	0.764444444444445
+LB-TASK-07	Multiple sclerosis	binary	AUROC	13	Row-global	0.782222222222222
+LB-TASK-07	Multiple sclerosis	binary	AUROC	14	Row-global	0.782222222222222
+LB-TASK-07	Multiple sclerosis	binary	AUROC	15	Row-global	0.795555555555556
+LB-TASK-07	Multiple sclerosis	binary	AUROC	16	Row-global	0.817777777777778
+LB-TASK-07	Multiple sclerosis	binary	AUROC	17	Row-global	0.804444444444444
+LB-TASK-07	Multiple sclerosis	binary	AUROC	18	Row-global	0.813333333333333
+LB-TASK-07	Multiple sclerosis	binary	AUROC	19	Row-global	0.711111111111111
+LB-TASK-07	Multiple sclerosis	binary	AUROC	20	Row-global	0.804444444444444
+LB-TASK-07	Multiple sclerosis	binary	AUROC	1	Participant	0.608888888888889
+LB-TASK-07	Multiple sclerosis	binary	AUROC	2	Participant	0.546666666666667
+LB-TASK-07	Multiple sclerosis	binary	AUROC	3	Participant	0.564444444444444
+LB-TASK-07	Multiple sclerosis	binary	AUROC	4	Participant	0.595555555555556
+LB-TASK-07	Multiple sclerosis	binary	AUROC	5	Participant	0.582222222222222
+LB-TASK-07	Multiple sclerosis	binary	AUROC	6	Participant	0.684444444444444
+LB-TASK-07	Multiple sclerosis	binary	AUROC	7	Participant	0.648888888888889
+LB-TASK-07	Multiple sclerosis	binary	AUROC	8	Participant	0.608888888888889
+LB-TASK-07	Multiple sclerosis	binary	AUROC	9	Participant	0.506666666666667
+LB-TASK-07	Multiple sclerosis	binary	AUROC	10	Participant	0.671111111111111
+LB-TASK-07	Multiple sclerosis	binary	AUROC	11	Participant	0.573333333333333
+LB-TASK-07	Multiple sclerosis	binary	AUROC	12	Participant	0.537777777777778
+LB-TASK-07	Multiple sclerosis	binary	AUROC	13	Participant	0.644444444444445
+LB-TASK-07	Multiple sclerosis	binary	AUROC	14	Participant	0.537777777777778
+LB-TASK-07	Multiple sclerosis	binary	AUROC	15	Participant	0.448888888888889
+LB-TASK-07	Multiple sclerosis	binary	AUROC	16	Participant	0.568888888888889
+LB-TASK-07	Multiple sclerosis	binary	AUROC	17	Participant	0.48
+LB-TASK-07	Multiple sclerosis	binary	AUROC	18	Participant	0.573333333333333
+LB-TASK-07	Multiple sclerosis	binary	AUROC	19	Participant	0.64
+LB-TASK-07	Multiple sclerosis	binary	AUROC	20	Participant	0.746666666666667
+LB-TASK-07	Multiple sclerosis	binary	AUROC	1	Landmark	0.306666666666667
+LB-TASK-07	Multiple sclerosis	binary	AUROC	2	Landmark	0.346666666666667
+LB-TASK-07	Multiple sclerosis	binary	AUROC	3	Landmark	0.497777777777778
+LB-TASK-07	Multiple sclerosis	binary	AUROC	4	Landmark	0.422222222222222
+LB-TASK-07	Multiple sclerosis	binary	AUROC	5	Landmark	0.315555555555556
+LB-TASK-07	Multiple sclerosis	binary	AUROC	6	Landmark	0.431111111111111
+LB-TASK-07	Multiple sclerosis	binary	AUROC	7	Landmark	0.364444444444445
+LB-TASK-07	Multiple sclerosis	binary	AUROC	8	Landmark	0.382222222222222
+LB-TASK-07	Multiple sclerosis	binary	AUROC	9	Landmark	0.466666666666667
+LB-TASK-07	Multiple sclerosis	binary	AUROC	10	Landmark	0.32
+LB-TASK-07	Multiple sclerosis	binary	AUROC	11	Landmark	0.448888888888889
+LB-TASK-07	Multiple sclerosis	binary	AUROC	12	Landmark	0.422222222222222
+LB-TASK-07	Multiple sclerosis	binary	AUROC	13	Landmark	0.502222222222222
+LB-TASK-07	Multiple sclerosis	binary	AUROC	14	Landmark	0.355555555555556
+LB-TASK-07	Multiple sclerosis	binary	AUROC	15	Landmark	0.275555555555556
+LB-TASK-07	Multiple sclerosis	binary	AUROC	16	Landmark	0.293333333333333
+LB-TASK-07	Multiple sclerosis	binary	AUROC	17	Landmark	0.324444444444444
+LB-TASK-07	Multiple sclerosis	binary	AUROC	18	Landmark	0.453333333333333
+LB-TASK-07	Multiple sclerosis	binary	AUROC	19	Landmark	0.515555555555556
+LB-TASK-07	Multiple sclerosis	binary	AUROC	20	Landmark	0.382222222222222
+LB-TASK-08	Prostate cancer	binary	AUROC	1	Row-global	0.629519450800915
+LB-TASK-08	Prostate cancer	binary	AUROC	2	Row-global	0.620594965675057
+LB-TASK-08	Prostate cancer	binary	AUROC	3	Row-global	0.624027459954233
+LB-TASK-08	Prostate cancer	binary	AUROC	4	Row-global	0.603661327231121
+LB-TASK-08	Prostate cancer	binary	AUROC	5	Row-global	0.625858123569794
+LB-TASK-08	Prostate cancer	binary	AUROC	6	Row-global	0.635469107551487
+LB-TASK-08	Prostate cancer	binary	AUROC	7	Row-global	0.625171624713959
+LB-TASK-08	Prostate cancer	binary	AUROC	8	Row-global	0.605491990846682
+LB-TASK-08	Prostate cancer	binary	AUROC	9	Row-global	0.590160183066362
+LB-TASK-08	Prostate cancer	binary	AUROC	10	Row-global	0.620366132723112
+LB-TASK-08	Prostate cancer	binary	AUROC	11	Row-global	0.608237986270023
+LB-TASK-08	Prostate cancer	binary	AUROC	12	Row-global	0.609153318077803
+LB-TASK-08	Prostate cancer	binary	AUROC	13	Row-global	0.594279176201373
+LB-TASK-08	Prostate cancer	binary	AUROC	14	Row-global	0.649199084668192
+LB-TASK-08	Prostate cancer	binary	AUROC	15	Row-global	0.611899313501144
+LB-TASK-08	Prostate cancer	binary	AUROC	16	Row-global	0.632951945080092
+LB-TASK-08	Prostate cancer	binary	AUROC	17	Row-global	0.578718535469108
+LB-TASK-08	Prostate cancer	binary	AUROC	18	Row-global	0.643478260869565
+LB-TASK-08	Prostate cancer	binary	AUROC	19	Row-global	0.621967963386728
+LB-TASK-08	Prostate cancer	binary	AUROC	20	Row-global	0.590389016018307
+LB-TASK-08	Prostate cancer	binary	AUROC	1	Participant	0.62974828375286
+LB-TASK-08	Prostate cancer	binary	AUROC	2	Participant	0.584897025171625
+LB-TASK-08	Prostate cancer	binary	AUROC	3	Participant	0.607322654462243
+LB-TASK-08	Prostate cancer	binary	AUROC	4	Participant	0.567276887871854
+LB-TASK-08	Prostate cancer	binary	AUROC	5	Participant	0.594965675057208
+LB-TASK-08	Prostate cancer	binary	AUROC	6	Participant	0.601372997711671
+LB-TASK-08	Prostate cancer	binary	AUROC	7	Participant	0.556979405034325
+LB-TASK-08	Prostate cancer	binary	AUROC	8	Participant	0.630892448512586
+LB-TASK-08	Prostate cancer	binary	AUROC	9	Participant	0.623112128146453
+LB-TASK-08	Prostate cancer	binary	AUROC	10	Participant	0.587643020594966
+LB-TASK-08	Prostate cancer	binary	AUROC	11	Participant	0.550572082379863
+LB-TASK-08	Prostate cancer	binary	AUROC	12	Participant	0.600228832951945
+LB-TASK-08	Prostate cancer	binary	AUROC	13	Participant	0.602288329519451
+LB-TASK-08	Prostate cancer	binary	AUROC	14	Participant	0.58421052631579
+LB-TASK-08	Prostate cancer	binary	AUROC	15	Participant	0.616704805491991
+LB-TASK-08	Prostate cancer	binary	AUROC	16	Participant	0.594050343249428
+LB-TASK-08	Prostate cancer	binary	AUROC	17	Participant	0.639816933638444
+LB-TASK-08	Prostate cancer	binary	AUROC	18	Participant	0.58421052631579
+LB-TASK-08	Prostate cancer	binary	AUROC	19	Participant	0.623112128146453
+LB-TASK-08	Prostate cancer	binary	AUROC	20	Participant	0.595881006864989
+LB-TASK-08	Prostate cancer	binary	AUROC	1	Landmark	0.61441647597254
+LB-TASK-08	Prostate cancer	binary	AUROC	2	Landmark	0.58421052631579
+LB-TASK-08	Prostate cancer	binary	AUROC	3	Landmark	0.602517162471396
+LB-TASK-08	Prostate cancer	binary	AUROC	4	Landmark	0.559267734553776
+LB-TASK-08	Prostate cancer	binary	AUROC	5	Landmark	0.596796338672769
+LB-TASK-08	Prostate cancer	binary	AUROC	6	Landmark	0.605720823798627
+LB-TASK-08	Prostate cancer	binary	AUROC	7	Landmark	0.548283752860412
+LB-TASK-08	Prostate cancer	binary	AUROC	8	Landmark	0.651029748283753
+LB-TASK-08	Prostate cancer	binary	AUROC	9	Landmark	0.627688787185355
+LB-TASK-08	Prostate cancer	binary	AUROC	10	Landmark	0.58649885583524
+LB-TASK-08	Prostate cancer	binary	AUROC	11	Landmark	0.554691075514874
+LB-TASK-08	Prostate cancer	binary	AUROC	12	Landmark	0.619221967963387
+LB-TASK-08	Prostate cancer	binary	AUROC	13	Landmark	0.596109839816934
+LB-TASK-08	Prostate cancer	binary	AUROC	14	Landmark	0.58421052631579
+LB-TASK-08	Prostate cancer	binary	AUROC	15	Landmark	0.618993135011442
+LB-TASK-08	Prostate cancer	binary	AUROC	16	Landmark	0.617391304347826
+LB-TASK-08	Prostate cancer	binary	AUROC	17	Landmark	0.612128146453089
+LB-TASK-08	Prostate cancer	binary	AUROC	18	Landmark	0.546224256292906
+LB-TASK-08	Prostate cancer	binary	AUROC	19	Landmark	0.625171624713959
+LB-TASK-08	Prostate cancer	binary	AUROC	20	Landmark	0.594508009153318
+LB-TASK-09	Tuberculosis	binary	AUROC	1	Row-global	0.90299823633157
+LB-TASK-09	Tuberculosis	binary	AUROC	2	Row-global	0.947971781305115
+LB-TASK-09	Tuberculosis	binary	AUROC	3	Row-global	0.966490299823633
+LB-TASK-09	Tuberculosis	binary	AUROC	4	Row-global	0.955908289241622
+LB-TASK-09	Tuberculosis	binary	AUROC	5	Row-global	0.917989417989418
+LB-TASK-09	Tuberculosis	binary	AUROC	6	Row-global	0.895061728395062
+LB-TASK-09	Tuberculosis	binary	AUROC	7	Row-global	0.961199294532628
+LB-TASK-09	Tuberculosis	binary	AUROC	8	Row-global	0.967372134038801
+LB-TASK-09	Tuberculosis	binary	AUROC	9	Row-global	0.921516754850088
+LB-TASK-09	Tuberculosis	binary	AUROC	10	Row-global	0.921516754850088
+LB-TASK-09	Tuberculosis	binary	AUROC	11	Row-global	0.969135802469136
+LB-TASK-09	Tuberculosis	binary	AUROC	12	Row-global	0.925044091710758
+LB-TASK-09	Tuberculosis	binary	AUROC	13	Row-global	0.947971781305115
+LB-TASK-09	Tuberculosis	binary	AUROC	14	Row-global	0.90652557319224
+LB-TASK-09	Tuberculosis	binary	AUROC	15	Row-global	0.938271604938272
+LB-TASK-09	Tuberculosis	binary	AUROC	16	Row-global	0.888888888888889
+LB-TASK-09	Tuberculosis	binary	AUROC	17	Row-global	0.927689594356261
+LB-TASK-09	Tuberculosis	binary	AUROC	18	Row-global	0.976190476190476
+LB-TASK-09	Tuberculosis	binary	AUROC	19	Row-global	0.935626102292769
+LB-TASK-09	Tuberculosis	binary	AUROC	20	Row-global	0.912698412698413
+LB-TASK-09	Tuberculosis	binary	AUROC	1	Participant	0.537918871252205
+LB-TASK-09	Tuberculosis	binary	AUROC	2	Participant	0.620811287477954
+LB-TASK-09	Tuberculosis	binary	AUROC	3	Participant	0.613756613756614
+LB-TASK-09	Tuberculosis	binary	AUROC	4	Participant	0.571428571428571
+LB-TASK-09	Tuberculosis	binary	AUROC	5	Participant	0.59700176366843
+LB-TASK-09	Tuberculosis	binary	AUROC	6	Participant	0.664021164021164
+LB-TASK-09	Tuberculosis	binary	AUROC	7	Participant	0.500881834215168
+LB-TASK-09	Tuberculosis	binary	AUROC	8	Participant	0.507936507936508
+LB-TASK-09	Tuberculosis	binary	AUROC	9	Participant	0.544973544973545
+LB-TASK-09	Tuberculosis	binary	AUROC	10	Participant	0.608465608465609
+LB-TASK-09	Tuberculosis	binary	AUROC	11	Participant	0.599647266313933
+LB-TASK-09	Tuberculosis	binary	AUROC	12	Participant	0.559964726631393
+LB-TASK-09	Tuberculosis	binary	AUROC	13	Participant	0.49647266313933
+LB-TASK-09	Tuberculosis	binary	AUROC	14	Participant	0.557319223985891
+LB-TASK-09	Tuberculosis	binary	AUROC	15	Participant	0.526455026455026
+LB-TASK-09	Tuberculosis	binary	AUROC	16	Participant	0.580246913580247
+LB-TASK-09	Tuberculosis	binary	AUROC	17	Participant	0.631393298059965
+LB-TASK-09	Tuberculosis	binary	AUROC	18	Participant	0.514109347442681
+LB-TASK-09	Tuberculosis	binary	AUROC	19	Participant	0.639329805996473
+LB-TASK-09	Tuberculosis	binary	AUROC	20	Participant	0.567901234567901
+LB-TASK-09	Tuberculosis	binary	AUROC	1	Landmark	0.542328042328042
+LB-TASK-09	Tuberculosis	binary	AUROC	2	Landmark	0.58641975308642
+LB-TASK-09	Tuberculosis	binary	AUROC	3	Landmark	0.652557319223986
+LB-TASK-09	Tuberculosis	binary	AUROC	4	Landmark	0.642857142857143
+LB-TASK-09	Tuberculosis	binary	AUROC	5	Landmark	0.578483245149912
+LB-TASK-09	Tuberculosis	binary	AUROC	6	Landmark	0.618165784832451
+LB-TASK-09	Tuberculosis	binary	AUROC	7	Landmark	0.526455026455026
+LB-TASK-09	Tuberculosis	binary	AUROC	8	Landmark	0.512345679012346
+LB-TASK-09	Tuberculosis	binary	AUROC	9	Landmark	0.616402116402116
+LB-TASK-09	Tuberculosis	binary	AUROC	10	Landmark	0.651675485008818
+LB-TASK-09	Tuberculosis	binary	AUROC	11	Landmark	0.624338624338624
+LB-TASK-09	Tuberculosis	binary	AUROC	12	Landmark	0.526455026455026
+LB-TASK-09	Tuberculosis	binary	AUROC	13	Landmark	0.563492063492063
+LB-TASK-09	Tuberculosis	binary	AUROC	14	Landmark	0.567019400352734
+LB-TASK-09	Tuberculosis	binary	AUROC	15	Landmark	0.611111111111111
+LB-TASK-09	Tuberculosis	binary	AUROC	16	Landmark	0.64373897707231
+LB-TASK-09	Tuberculosis	binary	AUROC	17	Landmark	0.621693121693122
+LB-TASK-09	Tuberculosis	binary	AUROC	18	Landmark	0.595238095238095
+LB-TASK-09	Tuberculosis	binary	AUROC	19	Landmark	0.663139329805996
+LB-TASK-09	Tuberculosis	binary	AUROC	20	Landmark	0.621693121693122
+LB-TASK-10	Ovarian cancer	binary	AUROC	1	Row-global	0.38671875
+LB-TASK-10	Ovarian cancer	binary	AUROC	2	Row-global	0.44921875
+LB-TASK-10	Ovarian cancer	binary	AUROC	3	Row-global	0.5859375
+LB-TASK-10	Ovarian cancer	binary	AUROC	4	Row-global	0.5078125
+LB-TASK-10	Ovarian cancer	binary	AUROC	5	Row-global	0.58203125
+LB-TASK-10	Ovarian cancer	binary	AUROC	6	Row-global	0.515625
+LB-TASK-10	Ovarian cancer	binary	AUROC	7	Row-global	0.453125
+LB-TASK-10	Ovarian cancer	binary	AUROC	8	Row-global	0.484375
+LB-TASK-10	Ovarian cancer	binary	AUROC	9	Row-global	0.50390625
+LB-TASK-10	Ovarian cancer	binary	AUROC	10	Row-global	0.52734375
+LB-TASK-10	Ovarian cancer	binary	AUROC	11	Row-global	0.546875
+LB-TASK-10	Ovarian cancer	binary	AUROC	12	Row-global	0.56640625
+LB-TASK-10	Ovarian cancer	binary	AUROC	13	Row-global	0.4296875
+LB-TASK-10	Ovarian cancer	binary	AUROC	14	Row-global	0.578125
+LB-TASK-10	Ovarian cancer	binary	AUROC	15	Row-global	0.46484375
+LB-TASK-10	Ovarian cancer	binary	AUROC	16	Row-global	0.46875
+LB-TASK-10	Ovarian cancer	binary	AUROC	17	Row-global	0.51171875
+LB-TASK-10	Ovarian cancer	binary	AUROC	18	Row-global	0.4453125
+LB-TASK-10	Ovarian cancer	binary	AUROC	19	Row-global	0.546875
+LB-TASK-10	Ovarian cancer	binary	AUROC	20	Row-global	0.47265625
+LB-TASK-10	Ovarian cancer	binary	AUROC	1	Participant	0.4453125
+LB-TASK-10	Ovarian cancer	binary	AUROC	2	Participant	0.44140625
+LB-TASK-10	Ovarian cancer	binary	AUROC	3	Participant	0.41015625
+LB-TASK-10	Ovarian cancer	binary	AUROC	4	Participant	0.40234375
+LB-TASK-10	Ovarian cancer	binary	AUROC	5	Participant	0.23828125
+LB-TASK-10	Ovarian cancer	binary	AUROC	6	Participant	0.515625
+LB-TASK-10	Ovarian cancer	binary	AUROC	7	Participant	0.5
+LB-TASK-10	Ovarian cancer	binary	AUROC	8	Participant	0.53515625
+LB-TASK-10	Ovarian cancer	binary	AUROC	9	Participant	0.43359375
+LB-TASK-10	Ovarian cancer	binary	AUROC	10	Participant	0.42578125
+LB-TASK-10	Ovarian cancer	binary	AUROC	11	Participant	0.51953125
+LB-TASK-10	Ovarian cancer	binary	AUROC	12	Participant	0.484375
+LB-TASK-10	Ovarian cancer	binary	AUROC	13	Participant	0.48828125
+LB-TASK-10	Ovarian cancer	binary	AUROC	14	Participant	0.48828125
+LB-TASK-10	Ovarian cancer	binary	AUROC	15	Participant	0.54296875
+LB-TASK-10	Ovarian cancer	binary	AUROC	16	Participant	0.5625
+LB-TASK-10	Ovarian cancer	binary	AUROC	17	Participant	0.42578125
+LB-TASK-10	Ovarian cancer	binary	AUROC	18	Participant	0.61328125
+LB-TASK-10	Ovarian cancer	binary	AUROC	19	Participant	0.44140625
+LB-TASK-10	Ovarian cancer	binary	AUROC	20	Participant	0.515625
+LB-TASK-10	Ovarian cancer	binary	AUROC	1	Landmark	0.40625
+LB-TASK-10	Ovarian cancer	binary	AUROC	2	Landmark	0.34765625
+LB-TASK-10	Ovarian cancer	binary	AUROC	3	Landmark	0.50390625
+LB-TASK-10	Ovarian cancer	binary	AUROC	4	Landmark	0.38671875
+LB-TASK-10	Ovarian cancer	binary	AUROC	5	Landmark	0.48046875
+LB-TASK-10	Ovarian cancer	binary	AUROC	6	Landmark	0.48828125
+LB-TASK-10	Ovarian cancer	binary	AUROC	7	Landmark	0.56640625
+LB-TASK-10	Ovarian cancer	binary	AUROC	8	Landmark	0.48046875
+LB-TASK-10	Ovarian cancer	binary	AUROC	9	Landmark	0.56640625
+LB-TASK-10	Ovarian cancer	binary	AUROC	10	Landmark	0.50390625
+LB-TASK-10	Ovarian cancer	binary	AUROC	11	Landmark	0.5703125
+LB-TASK-10	Ovarian cancer	binary	AUROC	12	Landmark	0.515625
+LB-TASK-10	Ovarian cancer	binary	AUROC	13	Landmark	0.46484375
+LB-TASK-10	Ovarian cancer	binary	AUROC	14	Landmark	0.4765625
+LB-TASK-10	Ovarian cancer	binary	AUROC	15	Landmark	0.5078125
+LB-TASK-10	Ovarian cancer	binary	AUROC	16	Landmark	0.48046875
+LB-TASK-10	Ovarian cancer	binary	AUROC	17	Landmark	0.43359375
+LB-TASK-10	Ovarian cancer	binary	AUROC	18	Landmark	0.5703125
+LB-TASK-10	Ovarian cancer	binary	AUROC	19	Landmark	0.54296875
+LB-TASK-10	Ovarian cancer	binary	AUROC	20	Landmark	0.48046875
+LB-TASK-11	Atopic dermatitis	continuous	R2	1	Row-global	0.513001964449496
+LB-TASK-11	Atopic dermatitis	continuous	R2	1	Participant	-0.0901850020829482
+LB-TASK-11	Atopic dermatitis	continuous	R2	1	Landmark	-0.116405617578417
+LB-TASK-11	Atopic dermatitis	continuous	R2	2	Row-global	0.367007365515741
+LB-TASK-11	Atopic dermatitis	continuous	R2	2	Participant	-0.166354506227291
+LB-TASK-11	Atopic dermatitis	continuous	R2	2	Landmark	-0.190040659491392
+LB-TASK-11	Atopic dermatitis	continuous	R2	3	Row-global	0.44458299974578
+LB-TASK-11	Atopic dermatitis	continuous	R2	3	Participant	-0.049659650957905
+LB-TASK-11	Atopic dermatitis	continuous	R2	3	Landmark	-0.0290002241274006
+LB-TASK-11	Atopic dermatitis	continuous	R2	4	Row-global	0.467603166364732
+LB-TASK-11	Atopic dermatitis	continuous	R2	4	Participant	-0.100369396941965
+LB-TASK-11	Atopic dermatitis	continuous	R2	4	Landmark	-0.102354530994488
+LB-TASK-11	Atopic dermatitis	continuous	R2	5	Row-global	0.451453894467175
+LB-TASK-11	Atopic dermatitis	continuous	R2	5	Participant	-0.0831804869502815
+LB-TASK-11	Atopic dermatitis	continuous	R2	5	Landmark	-0.0509764882229897
+LB-TASK-11	Atopic dermatitis	continuous	R2	6	Row-global	0.450986501160755
+LB-TASK-11	Atopic dermatitis	continuous	R2	6	Participant	-0.00989815639385028
+LB-TASK-11	Atopic dermatitis	continuous	R2	6	Landmark	-0.0382218691020448
+LB-TASK-11	Atopic dermatitis	continuous	R2	7	Row-global	0.451200846270526
+LB-TASK-11	Atopic dermatitis	continuous	R2	7	Participant	-0.0217919679761738
+LB-TASK-11	Atopic dermatitis	continuous	R2	7	Landmark	-0.0249981128799179
+LB-TASK-11	Atopic dermatitis	continuous	R2	8	Row-global	0.410803812694882
+LB-TASK-11	Atopic dermatitis	continuous	R2	8	Participant	-0.114309727379945
+LB-TASK-11	Atopic dermatitis	continuous	R2	8	Landmark	-0.113435987105789
+LB-TASK-11	Atopic dermatitis	continuous	R2	9	Row-global	0.480167761836898
+LB-TASK-11	Atopic dermatitis	continuous	R2	9	Participant	-0.0370592434399359
+LB-TASK-11	Atopic dermatitis	continuous	R2	9	Landmark	-0.0586223592811983
+LB-TASK-11	Atopic dermatitis	continuous	R2	10	Row-global	0.555749738756038
+LB-TASK-11	Atopic dermatitis	continuous	R2	10	Participant	-0.0632107001497408
+LB-TASK-11	Atopic dermatitis	continuous	R2	10	Landmark	-0.0395055438307081
+LB-TASK-11	Atopic dermatitis	continuous	R2	11	Row-global	0.416511317608718
+LB-TASK-11	Atopic dermatitis	continuous	R2	11	Participant	-0.0509704754100704
+LB-TASK-11	Atopic dermatitis	continuous	R2	11	Landmark	-0.135370495504157
+LB-TASK-11	Atopic dermatitis	continuous	R2	12	Row-global	0.458739106249747
+LB-TASK-11	Atopic dermatitis	continuous	R2	12	Participant	-0.039754315993094
+LB-TASK-11	Atopic dermatitis	continuous	R2	12	Landmark	-0.0683781592019641
+LB-TASK-11	Atopic dermatitis	continuous	R2	13	Row-global	0.452775383316889
+LB-TASK-11	Atopic dermatitis	continuous	R2	13	Participant	-0.082286325043065
+LB-TASK-11	Atopic dermatitis	continuous	R2	13	Landmark	-0.189911531337728
+LB-TASK-11	Atopic dermatitis	continuous	R2	14	Row-global	0.299091856496283
+LB-TASK-11	Atopic dermatitis	continuous	R2	14	Participant	-0.358229715720871
+LB-TASK-11	Atopic dermatitis	continuous	R2	14	Landmark	-0.283058083516285
+LB-TASK-11	Atopic dermatitis	continuous	R2	15	Row-global	0.398918057883806
+LB-TASK-11	Atopic dermatitis	continuous	R2	15	Participant	-0.131772342449525
+LB-TASK-11	Atopic dermatitis	continuous	R2	15	Landmark	-0.151233905270557
+LB-TASK-11	Atopic dermatitis	continuous	R2	16	Row-global	0.417687726122342
+LB-TASK-11	Atopic dermatitis	continuous	R2	16	Participant	-0.2313829174471
+LB-TASK-11	Atopic dermatitis	continuous	R2	16	Landmark	-0.499591539856729
+LB-TASK-11	Atopic dermatitis	continuous	R2	17	Row-global	0.495109869698837
+LB-TASK-11	Atopic dermatitis	continuous	R2	17	Participant	0.000249891048541895
+LB-TASK-11	Atopic dermatitis	continuous	R2	17	Landmark	-0.052692230012638
+LB-TASK-11	Atopic dermatitis	continuous	R2	18	Row-global	0.464642645317856
+LB-TASK-11	Atopic dermatitis	continuous	R2	18	Participant	-0.395956686183816
+LB-TASK-11	Atopic dermatitis	continuous	R2	18	Landmark	-0.174862318255163
+LB-TASK-11	Atopic dermatitis	continuous	R2	19	Row-global	0.551159073643253
+LB-TASK-11	Atopic dermatitis	continuous	R2	19	Participant	-0.0876405305476977
+LB-TASK-11	Atopic dermatitis	continuous	R2	19	Landmark	-0.166580859047962
+LB-TASK-11	Atopic dermatitis	continuous	R2	20	Row-global	0.39201773180115
+LB-TASK-11	Atopic dermatitis	continuous	R2	20	Participant	-0.0299015018383308
+LB-TASK-11	Atopic dermatitis	continuous	R2	20	Landmark	-0.0759573870536725
+LB-TASK-12	Influenza response	continuous	R2	1	Row-global	0.912018904450036
+LB-TASK-12	Influenza response	continuous	R2	1	Participant	0.0258724201726553
+LB-TASK-12	Influenza response	continuous	R2	1	Landmark	-0.0131230032755738
+LB-TASK-12	Influenza response	continuous	R2	2	Row-global	0.91239397205199
+LB-TASK-12	Influenza response	continuous	R2	2	Participant	0.0671845231962378
+LB-TASK-12	Influenza response	continuous	R2	2	Landmark	-0.00323366726969376
+LB-TASK-12	Influenza response	continuous	R2	3	Row-global	0.902320009950213
+LB-TASK-12	Influenza response	continuous	R2	3	Participant	0.0678643941451628
+LB-TASK-12	Influenza response	continuous	R2	3	Landmark	-0.00351212266823175
+LB-TASK-12	Influenza response	continuous	R2	4	Row-global	0.907174749296359
+LB-TASK-12	Influenza response	continuous	R2	4	Participant	0.0496588797221509
+LB-TASK-12	Influenza response	continuous	R2	4	Landmark	-0.00193574908484107
+LB-TASK-12	Influenza response	continuous	R2	5	Row-global	0.911781370842365
+LB-TASK-12	Influenza response	continuous	R2	5	Participant	0.052721074281655
+LB-TASK-12	Influenza response	continuous	R2	5	Landmark	-0.00692559694463735
+LB-TASK-12	Influenza response	continuous	R2	6	Row-global	0.911478066885436
+LB-TASK-12	Influenza response	continuous	R2	6	Participant	0.0664721139364988
+LB-TASK-12	Influenza response	continuous	R2	6	Landmark	-0.00865649615168307
+LB-TASK-12	Influenza response	continuous	R2	7	Row-global	0.910499386822757
+LB-TASK-12	Influenza response	continuous	R2	7	Participant	0.0482058382237527
+LB-TASK-12	Influenza response	continuous	R2	7	Landmark	-0.0157222982771985
+LB-TASK-12	Influenza response	continuous	R2	8	Row-global	0.903358065593288
+LB-TASK-12	Influenza response	continuous	R2	8	Participant	0.0611026945492973
+LB-TASK-12	Influenza response	continuous	R2	8	Landmark	-0.010608368484748
+LB-TASK-12	Influenza response	continuous	R2	9	Row-global	0.913444115360185
+LB-TASK-12	Influenza response	continuous	R2	9	Participant	0.0423280534755864
+LB-TASK-12	Influenza response	continuous	R2	9	Landmark	-0.00562842561645827
+LB-TASK-12	Influenza response	continuous	R2	10	Row-global	0.900654892300628
+LB-TASK-12	Influenza response	continuous	R2	10	Participant	-0.0182084981726027
+LB-TASK-12	Influenza response	continuous	R2	10	Landmark	-0.00394662225514431
+LB-TASK-12	Influenza response	continuous	R2	11	Row-global	0.917529337831533
+LB-TASK-12	Influenza response	continuous	R2	11	Participant	0.0571774217477792
+LB-TASK-12	Influenza response	continuous	R2	11	Landmark	-0.00212327973902116
+LB-TASK-12	Influenza response	continuous	R2	12	Row-global	0.892340486392473
+LB-TASK-12	Influenza response	continuous	R2	12	Participant	0.0608477026642385
+LB-TASK-12	Influenza response	continuous	R2	12	Landmark	-0.00865282614495833
+LB-TASK-12	Influenza response	continuous	R2	13	Row-global	0.90534143116902
+LB-TASK-12	Influenza response	continuous	R2	13	Participant	0.0358298567614401
+LB-TASK-12	Influenza response	continuous	R2	13	Landmark	-0.00472194183863772
+LB-TASK-12	Influenza response	continuous	R2	14	Row-global	0.91463933480165
+LB-TASK-12	Influenza response	continuous	R2	14	Participant	0.060102808122237
+LB-TASK-12	Influenza response	continuous	R2	14	Landmark	-0.0053879383644031
+LB-TASK-12	Influenza response	continuous	R2	15	Row-global	0.918483801791071
+LB-TASK-12	Influenza response	continuous	R2	15	Participant	0.0434134816523191
+LB-TASK-12	Influenza response	continuous	R2	15	Landmark	-0.0176612610217737
+LB-TASK-12	Influenza response	continuous	R2	16	Row-global	0.906858349298551
+LB-TASK-12	Influenza response	continuous	R2	16	Participant	0.0299856162872667
+LB-TASK-12	Influenza response	continuous	R2	16	Landmark	-0.00469724055468568
+LB-TASK-12	Influenza response	continuous	R2	17	Row-global	0.89881864222914
+LB-TASK-12	Influenza response	continuous	R2	17	Participant	0.0394190887736109
+LB-TASK-12	Influenza response	continuous	R2	17	Landmark	-0.0114351701269393
+LB-TASK-12	Influenza response	continuous	R2	18	Row-global	0.915935976237947
+LB-TASK-12	Influenza response	continuous	R2	18	Participant	0.0721580614149687
+LB-TASK-12	Influenza response	continuous	R2	18	Landmark	-0.00404200267889676
+LB-TASK-12	Influenza response	continuous	R2	19	Row-global	0.908843443603199
+LB-TASK-12	Influenza response	continuous	R2	19	Participant	0.0468644595553911
+LB-TASK-12	Influenza response	continuous	R2	19	Landmark	-0.00207998498277662
+LB-TASK-12	Influenza response	continuous	R2	20	Row-global	0.907807053112561
+LB-TASK-12	Influenza response	continuous	R2	20	Participant	0.0529739667931126
+LB-TASK-12	Influenza response	continuous	R2	20	Landmark	-0.00745542869860438

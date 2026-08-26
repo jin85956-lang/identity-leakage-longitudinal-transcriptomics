@@ -1,0 +1,2 @@
+tasks	estimand	estimate	permutation_p_value_two_sided	null_permutations	seed
+10	Spearman correlation: same-participant eligible-neighbor fraction versus arbitrary-label apparent optimism	0.975757575757576	3.9999600004e-05	100000	21169913

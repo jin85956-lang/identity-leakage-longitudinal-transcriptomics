@@ -1,0 +1,7 @@
+query_family	query
+treatment_response	"Homo sapiens"[Organism] AND gse[ETYP] AND 2014:2026[PDAT] AND ("treatment response"[All Fields] OR responder[All Fields] OR nonresponder[All Fields])
+longitudinal_pre_post	"Homo sapiens"[Organism] AND gse[ETYP] AND 2014:2026[PDAT] AND (longitudinal[All Fields] OR "paired samples"[All Fields] OR "pre-treatment"[All Fields] OR "post-treatment"[All Fields])
+relapse_remission_progression	"Homo sapiens"[Organism] AND gse[ETYP] AND 2014:2026[PDAT] AND (relapse[All Fields] OR remission[All Fields] OR progression[All Fields]) AND (patient[All Fields] OR participant[All Fields] OR cohort[All Fields])
+vaccine_challenge	"Homo sapiens"[Organism] AND gse[ETYP] AND 2014:2026[PDAT] AND (vaccination[All Fields] OR vaccine[All Fields] OR challenge[All Fields]) AND (response[All Fields] OR baseline[All Fields] OR longitudinal[All Fields])
+toxicity_adverse_event	"Homo sapiens"[Organism] AND gse[ETYP] AND 2014:2026[PDAT] AND (toxicity[All Fields] OR "adverse event"[All Fields] OR "immune-related adverse"[All Fields]) AND (patient[All Fields] OR participant[All Fields] OR cohort[All Fields])
+intervention_baseline_followup	"Homo sapiens"[Organism] AND gse[ETYP] AND 2014:2026[PDAT] AND (intervention[All Fields] OR therapy[All Fields]) AND (baseline[All Fields] OR follow-up[All Fields] OR "before and after"[All Fields])

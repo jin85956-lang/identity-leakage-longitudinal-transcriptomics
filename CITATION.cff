@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or result archive, please cite the associated article and this software release."
+title: "Identity leakage in longitudinal clinical transcriptomics: code and result archive"
+type: software
+authors:
+  - family-names: Xin
+    given-names: Zhipeng
+    affiliation: Hubei University of Chinese Medicine
+version: 1.0.0
+date-released: 2026-08-26
+license: MIT
+keywords:
+  - data leakage
+  - longitudinal transcriptomics
+  - cross-validation
+  - repeated measures
+  - clinical prediction

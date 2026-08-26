@@ -1,0 +1,13 @@
+task_id	task	accessions	outcome_type	outcome	participants	included_rows	median_rows_per_participant	row_range_per_participant	landmark
+LB-TASK-01	Crohn disease	GSE207465	binary	Week-8 clinical remission Y versus N	617	1204	2	1-2	One induction-week-0 row per participant; deterministic duplicate aggregation if needed
+LB-TASK-02	Ulcerative colitis	GSE73661	binary	First documented post-baseline UC responder label R versus NR, ordered by earliest assessment week	64	159	2	2-3	W0 biopsy
+LB-TASK-03	Asthma	GSE134544	binary	Repository responder versus non-responder label	45	218	5	3-5	Week-0 whole-blood row; week -1 is a sensitivity landmark
+LB-TASK-04	Lupus nephritis	GSE200306	binary	Complete response versus partial or no response	34	66	2	1-2	First-biopsy glomerular profile
+LB-TASK-05	Typhoid challenge	GSE225930	binary	Developed enteric fever versus remained healthy	37	109	4	1-4	0-hour post-challenge profile
+LB-TASK-06	Melanoma	GSE91061	binary	PR/CR versus SD/PD; unknown response excluded	49	91	2	1-2	Pre-treatment tumor profile
+LB-TASK-07	Multiple sclerosis	GSE113004 | GSE113006	binary	Good versus poor response; indeterminate excluded	30	59	2	1-2	T0 pre-injection profile from GSE113004
+LB-TASK-08	Prostate cancer	GSE316750 | GSE70768	binary	Biochemical recurrence yes versus no	153	194	1	1-2	Tumor profile
+LB-TASK-09	Tuberculosis	GSE89403 | GSE295312	binary	Week-4 conversion versus conversion after week 4; missing or unevaluable conversion excluded	81	160	2	1-2	Diagnosis profile
+LB-TASK-10	Ovarian cancer	GSE319500	binary	Chemosensitive versus chemoresistant or chemorefractory; unresolved follow-up excluded	32	64	2	2-2	Pre-chemotherapy biopsy
+LB-TASK-11	Atopic dermatitis	GSE130588	continuous	Week-4 proportional EASI change from baseline in lesional skin	43	78	2	1-2	Baseline lesional profile
+LB-TASK-12	Influenza-season response	GSE68310	continuous	Spring minus baseline anti-A/H1N1 antibody titer	128	740	6	3-6	Baseline profile

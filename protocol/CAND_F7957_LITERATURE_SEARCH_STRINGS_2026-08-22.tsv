@@ -1,0 +1,5 @@
+search_id	concept	query
+LIT-F7957-Q1	postoperative Crohn endoscopic recurrence transcriptomics	(Crohn Disease OR Crohn's) AND (postoperative OR post-operative) AND (endoscopic recurrence OR Rutgeerts) AND (transcriptom* OR gene expression OR RNA-seq OR microarray)
+LIT-F7957-Q2	external or multicohort validation	(Crohn Disease OR Crohn's) AND (postoperative OR post-operative) AND (endoscopic recurrence OR Rutgeerts) AND (transcriptom* OR gene expression OR RNA-seq OR microarray) AND (external validation OR validation OR multicohort OR multi-cohort OR cross-cohort OR reproducib*)
+LIT-F7957-Q3	exact GEO accessions	GSE186582 OR GSE102133 OR GSE344060
+LIT-F7957-Q4	preoperative transcriptomic prediction	(Crohn Disease OR Crohn's) AND (postoperative recurrence OR post-operative recurrence) AND (transcriptom* OR gene expression) AND (predict* OR prognos*)

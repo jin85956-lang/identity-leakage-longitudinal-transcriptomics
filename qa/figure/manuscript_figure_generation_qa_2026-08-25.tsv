@@ -1,0 +1,5 @@
+check	observed	expected	status	detail
+plotting_script_completed	TRUE	TRUE	PASS	""
+plotting_warning_count	0	0	PASS	""
+expected_figure_count	14	14	PASS	Six main and eight supplementary figures
+asset_failures	0	0	PASS	""

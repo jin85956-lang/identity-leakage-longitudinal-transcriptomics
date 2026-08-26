@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-08-24 12:11:01 CST",
+  "r_version": "R version 4.5.2 (2025-10-31)",
+  "r_platform": "x86_64-pc-linux-gnu",
+  "os": {
+    "sysname": "Linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "version": "#1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026",
+    "nodename": "REDACTED_LOCAL_MACHINE",
+    "machine": "x86_64",
+    "login": "REDACTED_LOCAL_USER",
+    "user": "REDACTED_LOCAL_USER",
+    "effective_user": "REDACTED_LOCAL_USER"
+  },
+  "blas": "/usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.1",
+  "lapack": null,
+  "locale": "LC_CTYPE=C.UTF-8;LC_NUMERIC=C;LC_TIME=C.UTF-8;LC_COLLATE=C.UTF-8;LC_MONETARY=C.UTF-8;LC_MESSAGES=C.UTF-8;LC_PAPER=C.UTF-8;LC_NAME=C;LC_ADDRESS=C;LC_TELEPHONE=C;LC_MEASUREMENT=C.UTF-8;LC_IDENTIFICATION=C",
+  "project_dir": "PROJECT_ROOT"
+}

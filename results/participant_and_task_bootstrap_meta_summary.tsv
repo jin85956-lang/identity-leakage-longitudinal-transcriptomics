@@ -1,0 +1,2 @@
+estimand	tasks	point_estimate	ci_low	ci_high	positive_tasks	nonpositive_tasks
+median binary-task apparent AUROC optimism	10	0.090599627739803	0.0356608701920448	0.358967867695292	10	0

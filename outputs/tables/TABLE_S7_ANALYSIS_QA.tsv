@@ -1,0 +1,41 @@
+analysis	check	observed	expected	status	pass
+formal_split	all_12_tasks_complete	12	12	PASS	
+formal_split	all_locked_evaluation_arms_present	0	0	PASS	
+formal_split	each_task_arm_has_complete_repetition_map	0	0	PASS	
+formal_split	each_task_has_complete_paired_delta_map	0	0	PASS	
+formal_split	metric_keys_are_unique	0	0	PASS	
+formal_split	guarded_arms_have_zero_participant_overlap	0	0	PASS	
+formal_split	study_held_out_only_for_locked_independent_task	LB-TASK-08	LB-TASK-08	PASS	
+formal_split	row_global_and_row_nested_fold_maps_identical	0	0	PASS	
+formal_split	participant_and_landmark_fold_maps_aligned	0	0	PASS	
+formal_split	no_runtime_warnings	0	0	PASS	
+bootstrap	all_12_locked_tasks_present	TRUE	TRUE	PASS	
+bootstrap	ten_binary_and_two_continuous_tasks	10 | 2	10 | 2	PASS	
+bootstrap	all_tasks_have_20_repetitions	0	0	PASS	
+bootstrap	all_task_point_estimates_inside_bootstrap_intervals	0	0	PASS	
+bootstrap	all_positive_probabilities_are_valid	0	0	PASS	
+bootstrap	meta_bootstrap_has_ten_binary_tasks	10	10	PASS	
+bootstrap	meta_point_estimate_inside_interval	TRUE	TRUE	PASS	
+bootstrap	both_locked_random_effects_estimators_present	TRUE	TRUE	PASS	
+bootstrap	bootstrap_count_is_2000	2000	2000	PASS	
+bootstrap	bootstrap_seed_matches_lock	20260823	20260823	PASS	
+identity	all_12_tasks_complete	12	12	PASS	
+identity	both_locked_knn_arms_present	0	0	PASS	
+identity	each_task_arm_has_complete_repetition_map	0	0	PASS	
+identity	each_task_has_complete_delta_map	0	0	PASS	
+identity	participant_knn_has_zero_participant_overlap	0	0	PASS	
+permutation	all_12_tasks_complete	12	12	PASS	
+permutation	each_task_has_complete_permutation_map	0	0	PASS	
+permutation	guarded_folds_have_zero_participant_overlap	0	0	PASS	
+feature_cap	all_12_tasks_complete	12	12	PASS	
+feature_cap	all_five_locked_caps_present	0	0	PASS	
+feature_cap	each_task_cap_has_five_repetitions	0	0	PASS	
+feature_cap	participant_nested_has_zero_participant_overlap	0	0	PASS	
+feature_cap	fold_maps_identical_to_5000_feature_reference	0	0	PASS	
+feature_cap	no_runtime_warnings	0	0	PASS	
+random_forest	twelve_tasks_present			PASS	TRUE
+random_forest	five_repetitions_per_task			PASS	TRUE
+random_forest	both_arms_present			PASS	TRUE
+random_forest	guarded_participant_overlap_zero			PASS	TRUE
+random_forest	feature_count_not_above_500			PASS	TRUE
+random_forest	no_runtime_warnings			PASS	TRUE

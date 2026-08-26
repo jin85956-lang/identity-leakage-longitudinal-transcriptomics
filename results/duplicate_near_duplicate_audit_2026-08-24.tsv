@@ -1,0 +1,13 @@
+task_id	included_rows	duplicate_sample_ids	duplicate_biological_sample_ids	nearest_correlation_at_least_one_minus_1e_12	nearest_correlation_above_0_9999	nearest_correlation_above_0_999	same_participant_nearest_correlation_above_0_999	different_participant_nearest_correlation_above_0_999	status
+LB-TASK-01	1204	0	0	0	0	0	0	0	PASS
+LB-TASK-02	159	0	0	0	0	0	0	0	PASS
+LB-TASK-03	218	0	0	0	0	0	0	0	PASS
+LB-TASK-04	66	0	0	0	0	0	0	0	PASS
+LB-TASK-05	109	0	0	0	0	0	0	0	PASS
+LB-TASK-06	91	0	0	0	0	0	0	0	PASS
+LB-TASK-07	59	0	0	0	0	0	0	0	PASS
+LB-TASK-08	194	0	0	0	0	26	0	26	PASS
+LB-TASK-09	160	0	0	0	0	0	0	0	PASS
+LB-TASK-10	64	0	0	0	0	0	0	0	PASS
+LB-TASK-11	78	0	0	0	0	0	0	0	PASS
+LB-TASK-12	740	0	0	0	0	0	0	0	PASS

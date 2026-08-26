@@ -1,0 +1,16 @@
+check	observed	expected	status	detail
+citation_keys_resolve	0	0	PASS	
+core_references_are_cited	0	0	PASS	
+all_figure_captions_present	0	0	PASS	
+all_main_figures_cited_in_results	0	0	PASS	
+both_main_tables_cited	True	True	PASS	
+all_main_and_supplementary_figure_pairs_exist	0	0	PASS	
+task_sets_match_across_facts_tables_figures	12	12	PASS	
+table_1_matches_locked_facts	0	0	PASS	
+table_2_matches_locked_facts	0	0	PASS	
+figure_1_and_2_source_data_match_locked_facts	0	0	PASS	
+key_summary_values_present_in_manuscript	0	0	PASS	
+both_random_effects_estimators_present	2	2	PASS	
+novelty_claim_retains_search_boundary	True	True	PASS	
+supplement_preserves_analysis_boundaries	0	0	PASS	
+analysis_qa_table_contains_only_pass	0	0	PASS	

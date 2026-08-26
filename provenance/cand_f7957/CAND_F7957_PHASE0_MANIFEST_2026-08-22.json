@@ -1,0 +1,164 @@
+{
+  "candidate_id": "CAND-ALL-F7957FF4CEAC",
+  "generated_utc": "2026-08-22T13:37:03.254587+00:00",
+  "data_boundary": "GEO brief metadata, directory listings, and literature metadata/full text only; no expression matrix downloaded",
+  "databases_queried": {
+    "PubMed": "E-utilities esearch Q1-Q4 and efetch for unique records",
+    "PMC": "E-utilities efetch PMC12812310",
+    "OpenAlex": "works search Q1-Q4",
+    "Crossref": "works query.bibliographic Q1-Q4",
+    "Semantic Scholar": "paper search Q1 succeeded; Q2-Q4 returned HTTP 429 on initial call and one retry"
+  },
+  "raw_files": [
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE102133_gsm_brief_2026-08-22.soft",
+      "bytes": 189055,
+      "sha256": "53cbb7ae03d3bcf40a2199c2f34695bcb382054bb1a876ca769073abd9bb7dc5"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE102133_matrix_directory_2026-08-22.html",
+      "bytes": 603,
+      "sha256": "3841d418ffe86c4acf95f193865e9594c0dfe94f660e312c53e33f49ce877fc5"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE102133_series_brief_2026-08-22.soft",
+      "bytes": 4527,
+      "sha256": "a5a2a50d461913727e89c04b04041df57b4a14e4826e8e50708b933bf6b36a4f"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE102133_suppl_directory_2026-08-22.html",
+      "bytes": 673,
+      "sha256": "b6ff28e34292b443ce8a3af5497fd202cde8c25fc2db0cee0a408abb056c66a0"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE186582_gsm_brief_2026-08-22.soft",
+      "bytes": 1243355,
+      "sha256": "40b3ba5a4d1ac60ba0c0cab4dc929df6e9143d07af56928c7ba9865f9c063994"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE186582_matrix_directory_2026-08-22.html",
+      "bytes": 603,
+      "sha256": "6216728310b5246ca0824d54e13079a82b2f3ce2b481db707e65d0960a322a90"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE186582_series_brief_2026-08-22.soft",
+      "bytes": 17885,
+      "sha256": "45558a325f57814fd0267a066de7202da863890fafeac12a981772a27951374a"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE186582_suppl_directory_2026-08-22.html",
+      "bytes": 673,
+      "sha256": "1b192faa23b3dbeb54369001a5c63b702a21bcf89bbee44ef7a3b562ff45fb02"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE221161_series_brief_2026-08-22.soft",
+      "bytes": 8928,
+      "sha256": "217948c1c9c08d5b112495a0ed31f20884108caa434486a2a2732c78f1c2a74b"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE344060_gsm_brief_2026-08-22.soft",
+      "bytes": 895021,
+      "sha256": "d34f7de068c681bba77863029878fbccf11db6cba0f3b7db3f3d39bdc08f4a92"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE344060_matrix_directory_2026-08-22.html",
+      "bytes": 603,
+      "sha256": "43b60806e5368906684dd664b2562775bf2f10e3139cfa9aa844fff21d5b3629"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE344060_series_brief_2026-08-22.soft",
+      "bytes": 12994,
+      "sha256": "7d42f21310e292ad5f870bf679a837001a22e23b546d7de0ae3c82a494006e12"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/GSE344060_suppl_directory_2026-08-22.html",
+      "bytes": 597,
+      "sha256": "cda2eec85e7fc7fc6d24a1195251c853874ea42618534552f5a64468d82b3ce7"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/PMC12812310_fulltext_2026-08-22.xml",
+      "bytes": 129279,
+      "sha256": "de5f7dfa1384cf15af65e7cc10ccebb2237fcb180f6e11e2f9a099fe398ad022"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/crossref_Q1_search_2026-08-22.json",
+      "bytes": 99114,
+      "sha256": "6b2c7f5fb72551e83aea755a4ba6de6975ac3b8c80e9bcac9b43775f04101afc"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/crossref_Q2_search_2026-08-22.json",
+      "bytes": 107177,
+      "sha256": "ffa34dd5052c4ca38a8b4c2f801f559a1a05114d76f33ed43480fda3c6ea4724"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/crossref_Q3_search_2026-08-22.json",
+      "bytes": 187,
+      "sha256": "dab281f43ad947bb08ca06d68c317ea0a47c313b76a55bb39b51b70556153336"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/crossref_Q4_search_2026-08-22.json",
+      "bytes": 104035,
+      "sha256": "d9fd43898eb148d36d9e928697d43d3becdb2aff9d472a26de06b16a15460a85"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/openalex_Q1_search_2026-08-22.json",
+      "bytes": 667944,
+      "sha256": "4f272490468160014be15abf6bb942a35c8cc42c252d0b6f95bd0d3ae9812656"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/openalex_Q2_search_2026-08-22.json",
+      "bytes": 49741,
+      "sha256": "13e2a6db3e2ace7bf03ccd28e499e3f10d4eec6ad89302d024f353d2bb35611e"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/openalex_Q3_search_2026-08-22.json",
+      "bytes": 697,
+      "sha256": "8983d0b5c68e1a4b7dcafd19949e20030608f068ba443212a4277fbd3c770242"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/openalex_Q4_search_2026-08-22.json",
+      "bytes": 658141,
+      "sha256": "ed54b45c189be890ffd649530edf120def36452197a98e3946d73d8d89448205"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/pubmed_Q1-Q4_unique_efetch_2026-08-22.xml",
+      "bytes": 907825,
+      "sha256": "70aaec77bf760155ab90f49dd4bdcf5daa9fb9d57f253f6625942dd56328a0c2"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/pubmed_Q1_esearch_2026-08-22.json",
+      "bytes": 638,
+      "sha256": "992ae2e7fd5dd682deaf5361f3cb87156a5ef5a5985af3888ee46c21b17cdd7e"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/pubmed_Q2_esearch_2026-08-22.json",
+      "bytes": 759,
+      "sha256": "6cc14f51a93b583172356c668178a6284296e1a95baa7d8a37b721f5c13b9f82"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/pubmed_Q3_esearch_2026-08-22.json",
+      "bytes": 466,
+      "sha256": "a4428634218ab54347d915078b122293608dc400d1bc5e7adbcb235e8b5a4138"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/pubmed_Q4_esearch_2026-08-22.json",
+      "bytes": 546,
+      "sha256": "3b01b33a89d29df695ea8322026a1eaf0fa186ee3765a1788e6b6b2a988ef900"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/pubmed_exact_4_efetch_2026-08-22.xml",
+      "bytes": 105572,
+      "sha256": "46b70dec02d4333d034c9141a75ae75f18ed518f963682671d889862717b3aa6"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/pubmed_exact_4_esummary_2026-08-22.json",
+      "bytes": 10863,
+      "sha256": "45f088a50c63c136f67eb5dadcdc94779874b1e3022424de11ce8cc9f30239b0"
+    },
+    {
+      "path": "data/raw_metadata/cand_f7957/semantic_scholar_Q1_search_2026-08-22.json",
+      "bytes": 153619,
+      "sha256": "d489025089ca52fc7011c5ef3866214ff09f4ac59702af01824c3163fb2b6817"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "stage": "GEO result-blind screen and strict collision",
+  "input_sha256": "5aae97674c91af2409ffd798d58b386320e2aee051538c2df0d7e45991aa9ae5",
+  "source_studies": 12913,
+  "metadata_preliminary_studies": 1673,
+  "strict_collision_clusters": 295,
+  "candidate_rows": 295,
+  "failure_rows": 11981,
+  "reason_counts": {
+    "NO_HUMAN_PARTICIPANT_SIGNAL": 2442,
+    "NO_STANDARDIZED_BIOSPECIMEN": 3006,
+    "LIKELY_MODEL_SYSTEM_OR_IN_VITRO": 1086,
+    "NO_STANDARDIZED_DISEASE_CONTEXT": 1157,
+    "NO_INTERVENTION_OR_LONGITUDINAL_SIGNAL": 712,
+    "REPOSITORY_SAMPLE_COUNT_BELOW_10": 526,
+    "UNSUPPORTED_MODALITY": 1206,
+    "NO_STANDARDIZED_ENDPOINT_FAMILY": 779,
+    "NO_STANDARDIZED_INTERVENTION": 326,
+    "NO_STRICT_COLLISION_PARTNER": 741
+  },
+  "outputs": {
+    "results/GEO_RESULT_BLIND_STUDY_SCREEN_2026-08-22.tsv.gz": {
+      "bytes": 994043,
+      "sha256": "a55dc318ce2c6861121e6de140e6d8f8918cc9887a0a7eb0ecd871c2699f9762"
+    },
+    "results/collision_registry_geo_2026-08-22.tsv": {
+      "bytes": 94954,
+      "sha256": "bac8e6869383093ed1a2b506c8a059c88a8fa4a3f4e00eec990afd2e56f46c9f"
+    },
+    "results/candidate_registry.tsv": {
+      "bytes": 130720,
+      "sha256": "346aad0cffb1cb1b8d468f7ece257cdf037007b0c801fbb2d49c8b4674c84bf3"
+    },
+    "results/failure_ledger.tsv": {
+      "bytes": 3424542,
+      "sha256": "e4bad62bd7f9c126ae76b7f66194f0147108c7779a1a2c4fc3ef3c3f4249994a"
+    },
+    "reports/GEO_RESULT_BLIND_COLLISION_REPORT_2026-08-22.md": {
+      "bytes": 4491,
+      "sha256": "34b136bdbac1ac1bc538088f6208576b21c9a19186786f84130d889c6a204a8f"
+    }
+  },
+  "result_blind": true
+}

@@ -1,0 +1,8 @@
+domain	maximum_points	pre_literature	allowed_evidence	forbidden_evidence
+independent_validation_architecture	25	TRUE	repository identifiers; cohort descriptions; participant-overlap audit	AUC; p-value; effect direction
+endpoint_precision_clinical_leverage	20	TRUE	endpoint definition; timing; assay; intervention context	omics association; selected cutoff performance
+participant_sample_visit_linkage	15	TRUE	identifier dictionaries; sample manifests; deterministic replicate rules	outcome-informed sample selection
+processed_data_accessibility	15	TRUE	processed-file manifests; formats; hashes; byte sizes; access terms	result-dependent file selection
+effective_participant_count	10	TRUE	donor-level counts; paired-visit counts; study-level counts	cell count treated as participant count
+recent_literature_whitespace	10	FALSE	verified 2023-current collision searches; DOI/PMID; full methods	absence inferred from title-only search
+cost_reuse_practicality	5	TRUE	public access; reuse terms; no experimental requirement	assumed free access without verification

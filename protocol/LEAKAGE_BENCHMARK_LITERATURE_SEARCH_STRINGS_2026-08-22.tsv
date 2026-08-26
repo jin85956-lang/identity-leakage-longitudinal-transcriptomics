@@ -1,0 +1,9 @@
+query_id	concept_family	query_text	direct_collision_target
+LBQ01	core_leakage	transcriptomics cross-validation data leakage participant-level split	paired row-level versus participant-level predictive performance across public clinical transcriptomic tasks
+LBQ02	repeated_measures	gene expression repeated measures cross-validation subject-wise	validation unit in repeated human gene-expression samples
+LBQ03	omics_ml	omics machine learning sample-wise cross-validation subject leakage	performance inflation caused by samples from one person crossing folds
+LBQ04	benchmark	transcriptomic prediction patient-level cross-validation benchmark	multi-task empirical benchmark rather than a single case or simulation
+LBQ05	pseudoreplication	gene expression validation unit pseudoreplication machine learning	donor or patient count inflation linked to prediction metrics
+LBQ06	longitudinal	longitudinal transcriptomics cross-validation leakage	clinical longitudinal tasks with temporal and participant boundaries
+LBQ07	external_validation	leave-one-study-out transcriptomic prediction benchmark	paired internal participant-aware and study-held-out performance
+LBQ08	exact_phrase	"data leakage" transcriptomics cross-validation	papers explicitly using the leakage terminology in transcriptomic modeling

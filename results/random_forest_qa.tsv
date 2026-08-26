@@ -1,0 +1,7 @@
+check	pass	status
+twelve_tasks_present	TRUE	PASS
+five_repetitions_per_task	TRUE	PASS
+both_arms_present	TRUE	PASS
+guarded_participant_overlap_zero	TRUE	PASS
+feature_count_not_above_500	TRUE	PASS
+no_runtime_warnings	TRUE	PASS

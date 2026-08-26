@@ -1,0 +1,25 @@
+{
+  "stage": "CELLxGENE collection and dataset metadata harvest",
+  "metadata_only": true,
+  "source_url": "https://api.cellxgene.cziscience.com/curation/v1/collections",
+  "started_utc": "2026-08-22T13:06:39.077004+00:00",
+  "finished_utc": "2026-08-22T13:06:48.122017+00:00",
+  "collections": 388,
+  "datasets": 2216,
+  "collections_with_human_datasets": 332,
+  "human_datasets": 1616,
+  "outputs": {
+    "data/raw_metadata/cellxgene_collections_2026-08-22.json": {
+      "bytes": 3119412,
+      "sha256": "b2ae678e7cd1751f904c6c9ef0f4104d49f30f9bbb3a96d16157d511d1e7fd14"
+    },
+    "results/repository_collection_registry_cellxgene_2026-08-22.tsv.gz": {
+      "bytes": 214688,
+      "sha256": "975e5452fb2f2f227151a25d692873d81370751ca8a0425e2ee537c081f3edba"
+    },
+    "results/repository_dataset_registry_cellxgene_2026-08-22.tsv.gz": {
+      "bytes": 182798,
+      "sha256": "09da66fc51b25977cdec7cae7eddf10da4e0968763a617f18f74c4ad0dcf49d3"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "stage": "cross-repository result-blind standardization and collision",
+  "standardized_rows": 1811,
+  "strict_collisions": 308,
+  "cross_repository_collisions": 22,
+  "new_failures": 1766,
+  "repository_standardized_counts": {
+    "GEO": 1673,
+    "ImmPort": 110,
+    "CELLxGENE": 28
+  },
+  "new_failure_reason_counts": {
+    "IMMPORT_NO_HUMAN_PARTICIPANT_SIGNAL": 586,
+    "IMMPORT_NO_SUPPORTED_OMICS_MODALITY": 665,
+    "IMMPORT_NO_ENDPOINT_OR_LONGITUDINAL_SIGNAL": 79,
+    "IMMPORT_NO_STANDARDIZED_DISEASE_CONTEXT": 54,
+    "IMMPORT_NO_STANDARDIZED_BIOSPECIMEN": 14,
+    "IMMPORT_NO_STANDARDIZED_INTERVENTION": 8,
+    "CELLXGENE_NO_STANDARDIZED_DISEASE_CONTEXT": 134,
+    "CELLXGENE_NO_ENDPOINT_OR_LONGITUDINAL_SIGNAL": 137,
+    "CELLXGENE_NO_PARTICIPANT_SIGNAL": 19,
+    "CELLXGENE_NO_STANDARDIZED_BIOSPECIMEN": 8,
+    "CELLXGENE_NO_HUMAN_DATASET": 56,
+    "CELLXGENE_NO_STANDARDIZED_INTERVENTION": 6
+  },
+  "result_blind": true,
+  "outputs": {
+    "results/repository_study_registry_standardized_2026-08-22.tsv.gz": {
+      "bytes": 114856,
+      "sha256": "897d9e3840b9d20889a1c17f497c29a5e0ea4b6f28c52590909701f8e302857c"
+    },
+    "results/collision_registry_all_repositories_2026-08-22.tsv": {
+      "bytes": 139744,
+      "sha256": "d7da3c1e3ecbc2b029beff880d4a5b484b2b4a6d9248b9a550919aee50ccff59"
+    },
+    "results/candidate_registry.tsv": {
+      "bytes": 150167,
+      "sha256": "3d2592f3e17dd728e2b2b8810b163bb1d10574afe2a042a6f8250a76eab6adf3"
+    },
+    "results/failure_ledger.tsv": {
+      "bytes": 3968563,
+      "sha256": "3411ef5dbaa96a21104951979d1804da7d79cc3b4a01a7ed887eee827569090c"
+    },
+    "reports/CROSS_REPOSITORY_COLLISION_REPORT_2026-08-22.md": {
+      "bytes": 5405,
+      "sha256": "6700982e4d25a8af4951078b07ff9a57f4f26037581f368fc6646a8ed3137585"
+    }
+  }
+}
